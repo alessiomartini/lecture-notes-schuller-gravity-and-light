@@ -15,5 +15,5 @@ constructive-gravity talks and papers. One chapter per lecture, every point link
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Richie Dadhley, [notes on the Winter School](https://richie291.wixsite.com/theoreticalphysics/post/the-we-heraeus-international-winter-school-on-gravity-and-light), LaTeX [RichieDadhley/Winter-School-On-Gravity-and-Light](https://github.com/RichieDadhley/Winter-School-On-Gravity-and-Light). No licence stated: all rights reserved.
 
-Full inventory of Schuller's material: `../lecture-notes-schuller-courses/SOURCES.md` (local).
+Full inventory of Schuller's material: `../archive-schuller-sources/SOURCES.md` (local archive).
 All rights on the lectures belong to their authors; these are personal, non-commercial study notes.
