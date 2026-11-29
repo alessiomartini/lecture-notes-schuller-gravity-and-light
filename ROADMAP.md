@@ -80,6 +80,7 @@ ef{ch:c12}.
 - Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch08, ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
 ## Log
+- 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
 - 2026-11-22: ch29 (All spacetimes beyond Einstein, Obergurgl lectures, arXiv:1111.4824) written from the LaTeX source of the paper, all eight lectures; printed typos and inconsistent normalisations (Legendre map in Lecture VI, coefficients of Lecture VIII) flagged in coursenotes with [?]; paper figures not copied (one redrawn); no long exercises, so nothing added to appA.
