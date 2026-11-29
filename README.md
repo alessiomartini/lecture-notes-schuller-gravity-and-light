@@ -10,6 +10,7 @@ constructive-gravity talks and papers. One chapter per lecture, every point link
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).
+  Needs the private repo `alessiomartini/yt-transcripts` cloned next to this one (shared core).
 
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Richie Dadhley, [notes on the Winter School](https://richie291.wixsite.com/theoreticalphysics/post/the-we-heraeus-international-winter-school-on-gravity-and-light), LaTeX [RichieDadhley/Winter-School-On-Gravity-and-Light](https://github.com/RichieDadhley/Winter-School-On-Gravity-and-Light). No licence stated: all rights reserved.
