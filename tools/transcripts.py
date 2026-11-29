@@ -1,7 +1,7 @@
 """Build the per-lecture transcripts and the video table.
 
 Inputs (SOURCES below): materials/<csv>   n, kind, youtube, fautv, title, duration, lecturer (from the SOURCES inventory)
-  materials/transcripts/raw/ or ../lecture-notes-schuller-courses/materials/raw/C3/NNN-<id>.<lang>[-orig].json3   YouTube captions (NNN = csv row number), or
+  materials/transcripts/raw/NNN-<id>.<lang>[-orig].json3   YouTube captions (NNN = csv row number), or
   NNN-<id>.whisper.txt         local faster-whisper output ('seconds<TAB>text')
 Outputs:
   materials/transcripts/CXX-VYY.txt             one line per ~20 s, '[m:ss] text' (C = chapter number, V = video in the chapter)
@@ -19,7 +19,7 @@ from transcripts_core import find_raw, write_transcript
 
 MAT = ROOT / 'materials'
 # own downloads first, then the shared download of the inventory repo (NNN = csv row number, 1-based)
-RAWS = [MAT / 'transcripts/raw', ROOT.parent / 'lecture-notes-schuller-courses/materials/raw/C3']
+RAWS = [MAT / 'transcripts/raw']  # moved here from lecture-notes-schuller-courses/materials/raw/C3 on 2026-11-29
 # (csv in materials/, chapter offset, caption language)
 SOURCES = [('videos.csv', 0, 'en')]
 
