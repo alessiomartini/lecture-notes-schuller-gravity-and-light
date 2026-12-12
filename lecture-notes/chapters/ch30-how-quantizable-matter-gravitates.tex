@@ -600,17 +600,18 @@ Inserting these coefficients leads at once to drastic simplifications, derived i
 \end{lemma}
 \begin{proof}
 It suffices to rewrite the third partial derivatives of $g_\alpha$ covariantly:
-\[
-  g_{\alpha;(\beta\gamma\delta)}=g_{\alpha,\beta\gamma\delta}+g_{\mu,\nu\lambda}\bigl(-3\delta^\lambda_{(\delta}\delta^\nu_\gamma\Gamma^\mu_{\beta)\alpha}-3\delta^\mu_\alpha\delta^\nu_{(\beta}\Gamma^\lambda_{\gamma\delta)}\bigr)+\text{lower order terms},
-\]
+\begin{multline*}
+  g_{\alpha;(\beta\gamma\delta)}=g_{\alpha,\beta\gamma\delta}+\text{lower order terms}\\
+  +g_{\mu,\nu\lambda}\bigl(-3\delta^\lambda_{(\delta}\delta^\nu_\gamma\Gamma^\mu_{\beta)\alpha}-3\delta^\mu_\alpha\delta^\nu_{(\beta}\Gamma^\lambda_{\gamma\delta)}\bigr),
+\end{multline*}
 with the identity (used to recover the third partial derivatives)
 \[
   \Gamma^\alpha_{\beta\mu,\nu}=\Gamma^\alpha_{(\beta\mu,\nu)}-\tfrac23R^\alpha{}_{(\beta\mu)\nu}+\tfrac23\Gamma^\alpha_{\rho(\beta}\Gamma^\rho_{\mu)\nu}-\tfrac23\Gamma^\alpha_{\nu\rho}\Gamma^\rho_{\beta\mu}.
 \]
 In $(6)$ the chain rule in the first term, the derivative of $M_\alpha{}^\beta$ in the second and the divergence in the third all produce terms proportional to $\Gamma^\epsilon_{\kappa\lambda}$, which must vanish:
-\[
-  0=2\frac{\partial C}{\partial g_{\rho;\gamma\mu(\beta_1|}}M_\rho{}^{|\beta_2}\delta^{\beta_3)}_\epsilon\delta^\kappa_\gamma\delta^\lambda_\mu-2\frac{\partial C}{\partial g_{\rho;\gamma(\beta_1\beta_2|}}\delta^{|\beta_3)}_\epsilon M_\rho{}^\nu\delta^{(\kappa}_\nu\delta^{\lambda)}_\gamma .
-\]
+\begin{multline*}
+  0=2\frac{\partial C}{\partial g_{\rho;\gamma\mu(\beta_1|}}M_\rho{}^{|\beta_2}\delta^{\beta_3)}_\epsilon\delta^\kappa_\gamma\delta^\lambda_\mu\\-2\frac{\partial C}{\partial g_{\rho;\gamma(\beta_1\beta_2|}}\delta^{|\beta_3)}_\epsilon M_\rho{}^\nu\delta^{(\kappa}_\nu\delta^{\lambda)}_\gamma .
+\end{multline*}
 Contracting $\epsilon$ with $\kappa$ gives
 \[
   0=\frac{\partial C}{\partial g_{\rho;\lambda(\beta_1\beta_2|}}M_\rho{}^{|\beta_3)}-\frac{\partial C}{\partial g_{\rho;\beta_1\beta_2\beta_3}}M_\rho{}^\lambda .
@@ -709,36 +710,36 @@ up to two summands linear in the velocities, $K^{\alpha\beta}$ and $K$, which do
 \]
 
 \emph{An equation for $C$ alone.} $(10'')$ for $N=1$, $q=1$ gives $C_{\alpha\beta\,0}=\frac14P_{\gamma(\alpha}P_{\beta)\delta}\,\partial C/\partial\phi_{;\gamma\delta}$; $(11'')$ for $N=1$, $q=0$, with $C_{\alpha\beta}$ independent of $g_\rho$, reads $0=2C_{\alpha\beta\,0}\nabla^\beta\phi-\frac{\partial C}{\partial\phi_{;\rho\sigma}}{}^P\Gamma^{\tau\gamma}{}_{\rho\sigma\alpha\beta}\phi_{;\tau}-2\nabla_\gamma\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}$. Combined, with the explicit ${}^P\Gamma$ of (B6),
-\[
-  0=\frac{\partial C}{\partial\phi_{;\rho\sigma}}\bigl(\delta^\tau_{(\rho}P_{\sigma)(\alpha}\delta^\gamma_{\beta)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi-2\nabla_\mu\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}\qquad(*).
-\]
+\begin{multline*}
+  0=\frac{\partial C}{\partial\phi_{;\rho\sigma}}\bigl(\delta^\tau_{(\rho}P_{\sigma)(\alpha}\delta^\gamma_{\beta)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi\\-2\nabla_\mu\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}\qquad(*).
+\end{multline*}
 By the symmetry condition the last term drops out: expanding the divergence, $\nabla_\mu\partial C/\partial P^{\alpha\beta}{}_{,\mu\gamma}=\partial^2C/\partial\phi\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\phi+\partial^2C/\partial\phi_{;\rho}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\phi+\partial^2C/\partial\phi_{;\rho\sigma}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\nabla_\sigma\phi$, and the third covariant derivative is rewritten by commutators as a symmetrised third derivative plus terms with $R_{\kappa\tau}\nabla^\nu\phi$ (the formula is printed in the paper). Comparing the powers of $\phi_{;\alpha\beta}$ and $R_{\alpha\beta}$, none of these terms depends explicitly on $g_\alpha$ (Lemma~\ref{lem:c30-c}). For example the coefficient of the cubic part $C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\phi_{;\rho\sigma}\phi_{;\mu\nu}\phi_{;\kappa\epsilon}$ has to satisfy $0=C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\bigl(\delta^\tau_{(\rho}P_{\sigma)(\alpha}\delta^\gamma_{\beta)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi$. The remaining terms are treated with the exhaustive ansatz
 \begin{align*}
-  C={}&\sqrt{-\det P}\Bigl[C_f\bigl(\phi,\nabla_\alpha\phi\nabla^\alpha\phi,g^\alpha\nabla_\alpha\phi,g^\alpha g_\alpha\bigr)+R_{\alpha\beta}\bigl(a_1P^{\alpha\beta}+a_2\nabla^\alpha\phi\nabla^\beta\phi\bigr)\\
-  &+\nabla_\alpha\nabla_\beta\phi\bigl(a_3P^{\alpha\beta}+a_4\nabla^\alpha\phi\nabla^\beta\phi\bigr)+\nabla_\alpha\nabla_\beta\phi\nabla_\gamma\nabla_\delta\phi\bigl(a_5P^{\alpha\beta}P^{\gamma\delta}\\
-  &+a_6P^{\alpha\gamma}P^{\beta\delta}+a_7P^{\alpha\beta}\nabla^\gamma\phi\nabla^\delta\phi+a_8P^{\alpha\gamma}\nabla^\beta\phi\nabla^\delta\phi+a_9\nabla^\alpha\phi\nabla^\beta\phi\nabla^\gamma\phi\nabla^\delta\phi\bigr)\Bigr],
+  C={}&\sqrt{-\det P}\Bigl[C_f\bigl(\phi,\nabla_\alpha\phi\nabla^\alpha\phi,g^\alpha\nabla_\alpha\phi,g^\alpha g_\alpha\bigr)\\&+R_{\alpha\beta}\bigl(a_1P^{\alpha\beta}+a_2\nabla^\alpha\phi\nabla^\beta\phi\bigr)\\
+  &+\nabla_\alpha\nabla_\beta\phi\bigl(a_3P^{\alpha\beta}+a_4\nabla^\alpha\phi\nabla^\beta\phi\bigr)\\&+\nabla_\alpha\nabla_\beta\phi\nabla_\gamma\nabla_\delta\phi\bigl(a_5P^{\alpha\beta}P^{\gamma\delta}\\
+  &+a_6P^{\alpha\gamma}P^{\beta\delta}\\&+a_7P^{\alpha\beta}\nabla^\gamma\phi\nabla^\delta\phi\\&+a_8P^{\alpha\gamma}\nabla^\beta\phi\nabla^\delta\phi+a_9\nabla^\alpha\phi\nabla^\beta\phi\nabla^\gamma\phi\nabla^\delta\phi\bigr)\Bigr],
 \end{align*}
 where the $a_i$ are functions of $\phi$ and $\nabla_\alpha\phi\nabla^\alpha\phi$ and $C_f$ is free. Extracting all the information of $(*)$ one gets linear differential equations for the $a_i$, solved uniquely by
-\[
-  C=\sqrt{-\det P}\Bigl[a_1(\phi)R-2\frac{da_1(\phi)}{d\phi}P^{\alpha\beta}\phi_{;\alpha\beta}+C_f\bigl(\phi,\nabla_\alpha\phi\nabla^\alpha\phi,g^\alpha\nabla_\alpha\phi,g^\alpha g_\alpha\bigr)\Bigr].
-\]
+\begin{multline*}
+  C=\sqrt{-\det P}\Bigl[a_1(\phi)R-2\frac{da_1(\phi)}{d\phi}P^{\alpha\beta}\phi_{;\alpha\beta}\\+C_f\bigl(\phi,\nabla_\alpha\phi\nabla^\alpha\phi,g^\alpha\nabla_\alpha\phi,g^\alpha g_\alpha\bigr)\Bigr].
+\end{multline*}
 
 \emph{The potential $C_{\rho\sigma}$.} It cannot depend on $g_\alpha$, and two independent equations hold for it. The first is $(11'')$ for $N=2$, $q=0$,
-\[
-  0=-\frac{\partial C_{\{\rho\sigma|}}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu|\epsilon\kappa\}}\nabla_\tau\phi-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial P^{\epsilon\kappa}{}_{,\gamma\beta}},
-\]
+\begin{multline*}
+  0=-\frac{\partial C_{\{\rho\sigma|}}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu|\epsilon\kappa\}}\nabla_\tau\phi\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial P^{\epsilon\kappa}{}_{,\gamma\beta}},
+\end{multline*}
 where the brackets $\{\dots\}$ symmetrise the pairs $\rho\sigma$ and $\epsilon\kappa$ but not their individual indices; here $C_{\alpha\beta\,0}$ does not depend on $g_\alpha$ and $(10'')$, $N=2$, gives $C_{\alpha\beta\,B_1B_2}=0$. The second is $(11'')$ for $N=2$, $q=1$,
-\[
-  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{\partial C_0}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}\nabla_\tau\phi-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}},
-\]
+\begin{multline*}
+  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{\partial C_0}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}\nabla_\tau\phi\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}},
+\end{multline*}
 using $(9'')$ in the last term. The potential $C_0$ is eliminated by solving $(4'')$,
-\[
-  C_0=\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}\Bigl[\nabla_\beta\phi\,\nabla_\mu\bigl(C_{\kappa\tau}U^{\kappa\tau\,\beta\mu}\bigr)+\frac{\partial\tilde C_f}{\partial g_\rho}M_\rho{}^\beta\nabla_\beta\phi\Bigr],\qquad\tilde C_f=\sqrt{-\det P}\,C_f,
-\]
+\begin{multline*}
+  C_0=\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}\Bigl[\nabla_\beta\phi\,\nabla_\mu\bigl(C_{\kappa\tau}U^{\kappa\tau\,\beta\mu}\bigr)+\frac{\partial\tilde C_f}{\partial g_\rho}M_\rho{}^\beta\nabla_\beta\phi\Bigr],\\\tilde C_f=\sqrt{-\det P}\,C_f,
+\end{multline*}
 and inserted, where the second term in the brackets vanishes by the general form of $C$ above:
-\[
-  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}U^{\xi\delta\,\psi\zeta}\nabla_\tau\phi\nabla_\psi\phi\nabla_\zeta C_{\xi\delta}-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}}.
-\]
+\begin{multline*}
+  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}U^{\xi\delta\,\psi\zeta}\nabla_\tau\phi\nabla_\psi\phi\nabla_\zeta C_{\xi\delta}\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}}.
+\end{multline*}
 Writing out the divergence in $(4'')$: $C_{\rho\sigma}$ is at most linear in $R_{\alpha\beta}$ and at most quadratic in $\phi_{;\alpha\beta}$, with no mixed terms, for the same reason as above. These two equations then give the preliminary result
 \begin{align*}
   C_{\rho\sigma}={}&\sqrt{-\det P}\Bigl[(b_1\phi+b_2)\bigl(R_{\rho\sigma}-\tfrac12P_{\rho\sigma}R\bigr)+b_3R\,P_{\rho\sigma}\\
@@ -751,10 +752,14 @@ with constants $b_1,b_2,b_3$ and a new unknown function $a_2(\phi)$. The express
 together with $C_{\alpha\beta\,00}=0$ (so by $(9'')$ $C_{000}$ is independent of $R_{\rho\sigma}$) and the fact that $\partial C_{00}/\partial g_\rho$ cannot contain $R_{\rho\sigma}$, forces $b_1=0$. So
 \begin{align*}
   C_{\rho\sigma}&=\sqrt{-\det P}\Bigl[b_2\bigl(R_{\rho\sigma}-\tfrac12P_{\rho\sigma}R\bigr)+a_2(\phi)P_{\rho\sigma}\Bigr],\\
-  C_0&=\sqrt{-\det P}\Bigl[-2\frac{da_2(\phi)}{d\phi}+\frac{1}{\nabla_\alpha\phi\nabla^\alpha\phi}\frac{\partial C_f}{\partial g_\rho}M_\rho{}^\beta\nabla_\beta\phi\Bigr].
+  C_0&=\sqrt{-\det P}\Bigl[-2\frac{da_2(\phi)}{d\phi}\\&\qquad+\frac{1}{\nabla_\alpha\phi\nabla^\alpha\phi}\frac{\partial C_f}{\partial g_\rho}M_\rho{}^\beta\nabla_\beta\phi\Bigr].
 \end{align*}
 
-\emph{The remaining potentials.} The equation for $C_{\alpha\beta\,0}$ above gives $C_{\alpha\beta\,0}=-\sqrt{-\det P}\,\tfrac12\frac{da_1}{d\phi}P_{\alpha\beta}$, and $(10'')$ for $N=1$, $q=0$ gives $C_{\alpha\beta\gamma\delta}=\frac18[P_{\alpha\gamma}P_{\beta\delta}+P_{\beta\gamma}P_{\alpha\delta}-2P_{\alpha\beta}P_{\gamma\delta}]$. All other potentials with at least one pair $\alpha\beta$ vanish, recursively by $(10'')$ and because potentials with more than two capital indices do not depend on second derivatives. Only the potentials with indices ${}^0$ are left; with $C_{(N)}$ as in the statement, $(11'')$ gives the recursion. Putting everything together, and omitting the two summands linear in the velocities, namely $C_{\rho\sigma}K^{\rho\sigma}$ and the $a_2'$ part of $C_0K$ (they are of the kind that is dynamically irrelevant in Case study~I), gives $L$.
+\emph{The remaining potentials.} The equation for $C_{\alpha\beta\,0}$ above gives $C_{\alpha\beta\,0}=-\sqrt{-\det P}\,\tfrac12\frac{da_1}{d\phi}P_{\alpha\beta}$, and $(10'')$ for $N=1$, $q=0$ gives
+\[
+  C_{\alpha\beta\gamma\delta}=\tfrac18\bigl[P_{\alpha\gamma}P_{\beta\delta}+P_{\beta\gamma}P_{\alpha\delta}-2P_{\alpha\beta}P_{\gamma\delta}\bigr].
+\]
+All other potentials with at least one pair $\alpha\beta$ vanish, recursively by $(10'')$ and because potentials with more than two capital indices do not depend on second derivatives. Only the potentials with indices ${}^0$ are left; with $C_{(N)}$ as in the statement, $(11'')$ gives the recursion. Putting everything together, and omitting the two summands linear in the velocities, namely $C_{\rho\sigma}K^{\rho\sigma}$ and the $a_2'$ part of $C_0K$ (they are of the kind that is dynamically irrelevant in Case study~I), gives $L$.
 \end{proof}
 \begin{coursenote}[Slips and ambiguities in Step 9]
 (i) The printed $C_{\alpha\beta\gamma\delta}=\frac18[\dots]$ has no density and no coupling function: the factor $-a_1(\phi)\sqrt{-\det P}$ in front is in the Lagrangian, and with $a_1=-1/(2\kappa)$ it reproduces the supermetric $(16\kappa)^{-1}[\dots]$ of Case study~I, as it should. (ii) The symbol $a_2$ is used for the coefficient of $R_{\alpha\beta}\nabla^\alpha\phi\nabla^\beta\phi$ in the ansatz and later for a new function in $C_{\rho\sigma}$; the first one is shown to vanish by $(*)$, so the second is a new one. (iii) The recursion prints $\partial C_{(N-1)}/\partial\nabla_\beta\phi\;\nabla_\beta\phi$ with two lower indices; $\nabla^\beta\phi$ for the second factor is meant. (iv) Printed: ``Using equation the second equation derived in Step~9''; it is the equation for $C_{\alpha\beta\,0}$ above. (v) The potential $C_0$ ($C_B$ with $B={}^0$) differs from $C_{(1)}$ by the $a_2'$ term; that term, and $b_2$, are the two summands omitted from $L$. (vi) In $L$, $C_{(N)}$, $C_{(0)}$ stand for the part inside the brackets after taking out $\sqrt{-\det P}$. None of this was re-derived [?].
@@ -814,7 +819,7 @@ In the printed first equation of Step~2 the index $\mu\nu$ of $C$ is unbarred, i
 
 \section{Appendix B: field redefinitions suggested by the covariance equations}\label{sec:c30-appB}
 
-\gde{App.~B} The covariance equations reflect the tensor-density nature of the potentials $C_{B_1\dots B_N}(G^A,\partial G^A,\partial^2G^A)$; the partial derivatives of tensor fields are not tensors, and the equations say how they must be combined into a weight-one tensor density. A useful idea is to \emph{change the arguments} so as to simplify the covariance equations, possible when one of the fields can be used as a hypersurface metric.
+\gde{App.~B} The covariance equations reflect the tensor-density nature of the potentials $C_{B_1\dots B_N}(G^A,\allowbreak\partial G^A,\allowbreak\partial^2G^A)$; the partial derivatives of tensor fields are not tensors, and the equations say how they must be combined into a weight-one tensor density. A useful idea is to \emph{change the arguments} so as to simplify the covariance equations, possible when one of the fields can be used as a hypersurface metric.
 
 \subsection{Only a metric}\label{sec:c30-appB-metric}
 
@@ -878,7 +883,7 @@ Which geometries can be treated this way? For \emph{point-particle geometries of
 \cref{thm:c29-pde} (the fields $\hat P^{\alpha_1\dots\alpha_I}$), \cref{def:c29-spacetime}; area metrics: \cref{ex:c26-biref}.
 \end{recall}
 \begin{coursenote}[Slips in Appendix B]
-(i) The last bracket of (B22) has $\Gamma^\rho_{\mu\gamma}\Gamma^\sigma_{\beta\gamma}$ with the index $\gamma$ three times; by the pattern of the two other terms it should be $\Gamma^\sigma_{\beta\alpha}$ [?]. (ii) The equation numbers of (B6)--(B10) and (B20)--(B22) are those of the paper's PDF; I attached them to the lines of the \texttt{eqnarray} in the LaTeX source (one number per line without \verb|\nonumber|), which also fits the cross-references of Case study~II [?]. (iii) I did not check the long coefficient tensors $R_2$, $S_1$, $S_2$ and (B12) by computer algebra [?].
+(i) The last bracket of (B22) has $\Gamma^\rho_{\mu\gamma}\Gamma^\sigma_{\beta\gamma}$ with the index $\gamma$ three times; by the pattern of the two other terms it should be $\Gamma^\sigma_{\beta\alpha}$ [?]. (ii) The equation numbers of (B6)--(B10) and (B20)--(B22) are those of the paper's PDF; I attached them to the lines of the \texttt{eqnarray} in the LaTeX source (one number per line without \texttt{\textbackslash nonumber}), which also fits the cross-references of Case study~II [?]. (iii) I did not check the long coefficient tensors $R_2$, $S_1$, $S_2$ and (B12) by computer algebra [?].
 \end{coursenote}
 
 \section{Appendix C: the mechanism that determines the fields $g_\alpha$}\label{sec:c30-appC}
