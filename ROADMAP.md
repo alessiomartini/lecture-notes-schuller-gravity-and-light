@@ -17,11 +17,11 @@
 - [x] Ch05 L05 Tangent Spaces
 - [x] Ch05 tutorial 5: Tangent Spaces (section of chapter 5; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch06 L06 Fields
-- [ ] Ch06 tutorial 6: Fields (section of chapter 6; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch06 tutorial 6: Fields (section of chapter 6; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch07 L07 Connections
 - [x] Ch07 tutorial 7: Connections (section of chapter 7; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
-- [ ] Ch08 L08 Parallel Transport & Curvature
-- [ ] Ch08 tutorial 8: Parallel Transport Curvature (section of chapter 8; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch08 L08 Parallel Transport & Curvature
+- [x] Ch08 tutorial 8: Parallel Transport Curvature (section of chapter 8; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch09 L09 Newtonian spacetime is curved!
 - [x] Ch10 L10 Metric Manifolds
 - [x] Ch10 tutorial 9 & 10: Metric Manifolds (section of chapter 10; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
@@ -63,8 +63,6 @@
 ## Idee
 
 ## Decisioni e cose provate
-- Tutorial 6 (C06-V02): no YouTube captions and no local audio, so section "Tutorial 6" of ch06 is a placeholder; write it after `tools/whisper.py` or captions exist.
-- Ch08 (Parallel transport & curvature) not written yet (only C08-V02 tutorial transcript exists, no lecture transcript); ch07, ch09 and ch10 refer to it as "not yet written".
 - Ch07: Schuller's index order slips and the sign in the normal-coordinates chart are flagged in coursenotes. Ch10: exercise 6 symmetries verification is in appA-exam.
 - Ch06 lecture error flagged in a coursenote: the topology {pi^-1(U)} on TM is not the one making the charts homeomorphisms.
 
@@ -77,9 +75,10 @@ ef{ch:c12}.
 - Ch17: lecturer confirmed as Werner (second half of lecture 16 after its break; the csv has "Werner?"). Mis-hearings of the captions in ch15-17: warsaw law = Poisson, Romanian = Riemannian, Gauss Binet/Bernay = Gauss-Bonnet, fin solid = Finsler, Marcus Savannah = Marcus Werner, Swat shield = Schwarzschild. Ch16: the stationary line element and the sign of dt were not legible on the captions and are reconstructed (`[?]`); Morse index slip of the lecturer corrected in ch17.
 - Ch21-22: ch21 was written without ch20 (early epoch, no transcript yet): its recall of the table of omega, n, a(t) will need a cross-check when ch20 exists. Ch22: the lecture's Kruskal/Penrose slip (the lecturer says the drawn picture is Penrose, not Kruskal) is kept as a coursenote; the Eddington-Finkelstein component g_rr = -(1+2m/r) was recomputed by hand (captions garbled). Reading boxes cite the arXiv ids given in the brief without checking titles/content.
 
-- Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch08, ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
+- Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
 ## Log
+- 2026-12-13: ch08 (Parallel transport & curvature + tutorial 8) written from the whisper transcript of lecture 8 and the captions of tutorial 8; tutorial 6 of ch06 written from its whisper transcript; the "curvature convention not checked" notes in ch09/ch10/ch07 resolved. Known: the flatness theorem announced in lecture 7 is not stated in lecture 8; ch30 does not compile in the paged build (`\verb` in a coursenote, line 883), not touched.
 - 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.

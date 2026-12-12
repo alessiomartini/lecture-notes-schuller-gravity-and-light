@@ -9,13 +9,13 @@
 \midrule
 \seg{6}{1}{Lecture 6: Fields} & 1:15:10 & Why fields need bundles; bundles, fibres and sections; the tangent bundle of a smooth manifold built in detail (the projection, the topology, the atlas, the chart transition maps); smooth vector fields as smooth sections; the $C^\infty(M)$-module of vector fields and why it need not have a basis (the sphere cannot be combed);
 tensor fields as $C^\infty(M)$-multilinear maps; the gradient as a covector field. Student questions on sections and functions, on the disjoint union, on the initial topology and on bases of modules.\\
-\seg{6}{2}{Tutorial 6: Fields} & 1:01:16 & Solutions of the sheet by a tutor (not Schuller). \emph{No transcript is available} (the YouTube captions could not be downloaded and no local transcription has been run): this part of the chapter is not written yet, see \cref{sec:t06-1}.\\
+\seg{6}{2}{Tutorial 6: Fields} & 1:01:16 & Solutions of the sheet by a tutor (not Schuller): true/false questions on bundles, the tangent bundle and tensor fields; $\partial/\partial x^i$ as a smooth vector field; the Leibniz rule; components of a vector field; the topology and the atlas of the cotangent bundle, see \cref{sec:t06-1}.\\
 \bottomrule
 \end{tabularx}
 
 \smallskip
-\textbf{Transcript} \file{materials/transcripts/C06-V01.txt} (YouTube captions); there is no \file{C06-V02.txt}.
-\textbf{Sheet 6:} see \url{https://tales.mbivert.com/on-heraeus-winter-school-tutorials/}.
+\textbf{Transcripts} \file{materials/transcripts/C06-V01.txt} (YouTube captions) and \file{C06-V02.txt} (local whisper transcription, mis-hearings fixed).
+\textbf{Sheet 6:} \url{https://tales.mbivert.com/heraeus/Sheet_06.pdf}.
 \end{sources}
 
 \begin{reading}[Where this chapter sits in the other notes]
@@ -240,9 +240,80 @@ Schuller also mentions: in the lecture the first idea is to define $\mathrm df$ 
 % ==================================================================
 \section{Tutorial 6}\label{sec:t06-1}
 
-Tutorial 6, 1:01:16, \seg{6}{2}{video}, by a tutor, not Schuller. \textbf{This section is not written: no transcript of the video exists in \file{materials/transcripts/} and the sheet has not been consulted.} Sheet 6 is to be paraphrased, not copied; see \url{https://tales.mbivert.com/on-heraeus-winter-school-tutorials/} (and \url{https://tales.mbivert.com/heraeus/Sheet_06.pdf}).
-The lecture itself announced what the tutorial would cover (the following is \emph{from the lecture only}, not from the tutorial): checking that $\mathcal O_{TM}=\{\pi^{-1}(U)\}$ is a topology (see the course note in \cref{sec:c06-tangent} on why the topology has to be corrected); the construction of the atlas on the \emph{cotangent} bundle; and checking that $\mathrm df$ is $C^\infty(M)$-linear (\cref{ex:c06-df})
-\ts{6}{1}{22:44}\ts{6}{1}{1:07:21}\ts{6}{1}{1:14:18}. To be written when a transcript of the tutorial is available (YouTube captions or a local transcription, \file{tools/whisper.py}).
+Tutorial 6, 1:01:16, \seg{6}{2}{video}, by a tutor, not Schuller; the sheet is paraphrased, never copied (\url{https://tales.mbivert.com/heraeus/Sheet_06.pdf}; sheets at \url{https://tales.mbivert.com/on-heraeus-winter-school-tutorials/}). Topic: fields. Transcript: local whisper transcription of the audio (\file{C06-V02.txt}), mis-hearings fixed from context \ts{6}{2}{0:00}.
+
+\subsection*{Exercise 1: true or false}
+
+\paragraph{(A) Bundles.} \ts{6}{2}{0:24}
+\begin{enumerate}
+  \item A bundle is uniquely determined by its base space and its total space: \textbf{false}. A bundle consists of a base space $M$, a total space $E$ (here $TM$) and, importantly, a projection $\pi\colon TM\to M$, which is not mentioned. \ts{6}{2}{0:24}
+  \item A bundle consists of a smooth manifold and an injective map to a topological manifold: \textbf{false}. The projection was defined as \emph{surjective}; it may happen to be injective, but it need not. (The tutor says ``it has to be injective'' for ``surjective'' at one point, a slip.) \ts{6}{2}{1:10}
+  \item A bundle gives rise to the notion of fibres: \textbf{true}, the fibre over $p$ is defined as the pre-image $\pi^{-1}(\{p\})$. \ts{6}{2}{1:49}
+  \item The bundle projection has open pre-images of open sets of the base: \textbf{true}, this is the continuity of a map between topological spaces, and the projection was required to be smooth, hence continuous. \ts{6}{2}{2:24}
+  \item A bundle allows one to define a section $\sigma$ from the base space into the total space such that $\sigma\circ\pi=\mathrm{id}_{TM}$: \textbf{false}. A section is a map $M\to TM$ with $\pi\circ\sigma=\mathrm{id}_M$, the other way round. \ts{6}{2}{3:01}
+\end{enumerate}
+\paragraph{(B) The tangent bundle.} \ts{6}{2}{3:38}
+\begin{enumerate}
+  \item The total space is constructed by \emph{intersecting} all the tangent spaces $T_pM$: \textbf{false}, it is the (disjoint) \emph{union}. \ts{6}{2}{3:38}
+  \item The total space has double the dimension of the base space: \textbf{true} (the atlas built in the lecture has dimension $2\dim M$). \ts{6}{2}{4:07}
+  \item The total space carries an atlas inherited from the atlas of $M$: \textbf{true}. \ts{6}{2}{4:36}
+  \item The total space is the target space of a smooth vector field: \textbf{true}, a vector field is by definition a smooth section $M\to TM$. \ts{6}{2}{5:02}
+  \item The total space contains only tangent vectors: \textbf{true}, as a union of tangent spaces. \ts{6}{2}{5:23}
+\end{enumerate}
+\paragraph{(C) Tensor fields.} \ts{6}{2}{5:50}
+\begin{enumerate}
+  \item A tensor field on $M$ is a $C^\infty(M)$-multilinear map: \textbf{true}, a map from copies of the smooth sections of $T^*M$ and of $TM$ into $C^\infty(M)$ (to be precise one has to specify ``multilinear''). \ts{6}{2}{5:50}\ts{6}{2}{6:25}\ts{6}{2}{6:53}
+  \item A tensor field of valence $(r,s)$ sends $r$ covector fields and $s$ vector fields to a smooth function: \textbf{true}. \ts{6}{2}{7:20}
+  \item Tensor fields on the same manifold can be added: \textbf{true}, pointwise (at a point one has ordinary tensor spaces with addition and scalar multiplication); but being only $C^\infty(M)$-multilinear one has to be careful: one can no longer divide by an arbitrary function. \ts{6}{2}{7:46}\ts{6}{2}{8:15}\ts{6}{2}{8:42}
+  \item A tensor field of valence $(0,0)$ is a smooth function: \textbf{true}, by definition. \ts{6}{2}{9:06}
+  \item A tensor field has $r+s$ to the power $\dim M$ component functions in a chart: \textbf{false}, it is the other way round: $(\dim M)^{r+s}$, since each of the $r+s$ indices runs from $1$ to $\dim M$. \ts{6}{2}{9:31}
+\end{enumerate}
+
+\subsection*{Exercise 2: vector fields for practitioners}
+
+\begin{enumerate}
+  \item \emph{Why is $p\mapsto\partial/\partial x^i|_p$ a vector field on the chart domain $U$ of $(U,x)$?} A vector field is a smooth section. First one checks that it is a section: $\pi$ assigns to each tangent vector its base point, and the base point of $\partial/\partial x^i|_p$ is $p$, so $\pi\circ\partial/\partial x^i=\mathrm{id}$. Then smoothness: a map $U\to TU$ between two smooth manifolds is smooth iff it is so on the chart level, with the chart $x$ on $U$ and the inherited chart $\xi_x$ on $TU$; one inserts $\alpha=(\alpha^1,\dots,\alpha^d)\in\R^d$ in the composition $\xi_x\circ(\partial/\partial x^i)\circ x^{-1}$. The vector is $\partial/\partial x^i|_{x^{-1}(\alpha)}$, its chart image consists of the coordinates of the base point (the numbers $\alpha^1,\dots,\alpha^d$) and the components of the vector in the chart $x$, which, being the $i$-th basis vector, are zeros with a $1$ at the $i$-th place (the $(d+i)$-th entry of $\R^{2d}$):
+        \[
+          \alpha\longmapsto(\alpha^1,\dots,\alpha^d,0,\dots,1,\dots,0)\in\R^{2d},
+        \]
+        which is evidently smooth. So it is a smooth section, hence a vector field \ts{6}{2}{10:04}\ts{6}{2}{10:33}\ts{6}{2}{11:10}\ts{6}{2}{11:40}\ts{6}{2}{12:11}\ts{6}{2}{12:35}\ts{6}{2}{13:00}\ts{6}{2}{13:25}\ts{6}{2}{13:54}\ts{6}{2}{14:20}\ts{6}{2}{14:49}\ts{6}{2}{15:13}\ts{6}{2}{15:47}\ts{6}{2}{16:13}\ts{6}{2}{16:52}\ts{6}{2}{17:19}.
+  \item \emph{The Leibniz rule for functions $f,g\in C^\infty(M)$ and the vector field $\partial/\partial x^i$:} $\dfrac{\partial}{\partial x^i}(fg)=\dfrac{\partial f}{\partial x^i}\,g+f\,\dfrac{\partial g}{\partial x^i}$. First one identifies the objects: $fg$ is the pointwise product in $C^\infty(M)$, and the action of a vector field on a function is defined pointwise, $(\chi f)(p):=\chi(p)(f)$. Then at a point $p$,
+        \[
+          \Bigl(\frac{\partial}{\partial x^i}(fg)\Bigr)(p)=\frac{\partial}{\partial x^i}\Big|_p(fg)=\partial_i\bigl((fg)\circ x^{-1}\bigr)\bigl(x(p)\bigr),
+        \]
+        the $i$-th partial derivative of the function after the inverse of the chart map, evaluated at the chart image of $p$ (the definition recalled from the sheet of tutorial 5). The function $(fg)\circ x^{-1}$ is the pointwise product of $f\circ x^{-1}$ and $g\circ x^{-1}$ (the pointwise product, after insertion of the point, is the product on $\R$, which distributes over the composition), so the ordinary product rule applies; translating back, $\partial f/\partial x^i|_p\,g(p)+f(p)\,\partial g/\partial x^i|_p$; this holds at every $p$, so the rule holds \ts{6}{2}{17:48}\ts{6}{2}{18:13}\ts{6}{2}{18:52}\ts{6}{2}{19:16}\ts{6}{2}{19:49}\ts{6}{2}{20:15}\ts{6}{2}{20:46}\ts{6}{2}{21:17}\ts{6}{2}{21:50}\ts{6}{2}{22:13}\ts{6}{2}{22:43}\ts{6}{2}{23:18}\ts{6}{2}{23:45}\ts{6}{2}{24:13}\ts{6}{2}{24:51}\ts{6}{2}{25:16}\ts{6}{2}{25:53}.
+  \item \emph{Expand a vector field $\chi$ on the chart domain in terms of component functions $\chi^i\in C^\infty(M)$.} At each $p\in U$ the vector $\chi(p)$ expands in the basis of the chart, $\chi(p)=\chi^i(p)\,\partial/\partial x^i|_p$; the numbers $\chi^i(p)$, as $p$ varies, are the component \emph{functions}, so $\chi=\chi^i\,\partial/\partial x^i$ on $U$ (only on the chart domain, where the expansion exists) \ts{6}{2}{25:53}\ts{6}{2}{26:15}\ts{6}{2}{26:41}\ts{6}{2}{27:04}\ts{6}{2}{27:25}\ts{6}{2}{27:48}.
+  \item \emph{Of which covector field does one obtain the component functions $\chi^i$?} At each point $\chi^i(p)=\mathrm dx^i_p\bigl(\chi(p)\bigr)$, the gradient of the coordinate function applied to the vector. Dropping $p$, the component function is the covector field $\mathrm dx^i$ applied to $\chi$, $\chi^i=\mathrm dx^i(\chi)$ \ts{6}{2}{28:11}\ts{6}{2}{28:34}\ts{6}{2}{28:59}\ts{6}{2}{29:22}.
+\end{enumerate}
+
+\subsection*{Exercise 3: the atlas of the cotangent bundle}
+
+Construct an atlas for the cotangent bundle $\pi\colon T^*M\to M$, with $T^*M=\bigsqcup_pT^*_pM$ and $\pi$ sending a covector to its base point, just as the atlas of the tangent bundle was constructed in the lecture \ts{6}{2}{29:48}\ts{6}{2}{30:13}.
+\begin{enumerate}
+  \item \emph{A topology.} Let $\mathcal O_{T^*M}:=\{\pi^{-1}(U)\mid U\in\mathcal O_M\}$. The three axioms of a topology:
+        \begin{itemize}
+          \item $\emptyset\in\mathcal O_{T^*M}$: $\pi^{-1}(\emptyset)=\{\omega\mid\pi(\omega)\in\emptyset\}=\emptyset$, since $\pi$ is a map and every covector lands somewhere. \ts{6}{2}{30:42}\ts{6}{2}{31:10}\ts{6}{2}{31:31}\ts{6}{2}{32:02}
+          \item $T^*M\in\mathcal O_{T^*M}$: $\pi^{-1}(M)=T^*M$, since the projection maps into $M$ and $M\in\mathcal O_M$. \ts{6}{2}{32:27}\ts{6}{2}{32:58}\ts{6}{2}{33:30}\ts{6}{2}{33:58}
+          \item Closed under finite intersections: $\pi^{-1}(u)\cap\pi^{-1}(v)=\{\omega\mid\pi(\omega)\in u\text{ and }\pi(\omega)\in v\}=\pi^{-1}(u\cap v)$, and $u\cap v$ is open in $M$. \ts{6}{2}{34:28}\ts{6}{2}{34:54}\ts{6}{2}{35:21}\ts{6}{2}{35:46}\ts{6}{2}{36:12}\ts{6}{2}{36:37}\ts{6}{2}{37:01}\ts{6}{2}{37:22}\ts{6}{2}{37:45}\ts{6}{2}{38:08}\ts{6}{2}{38:30}
+          \item Closed under arbitrary unions: $\omega\in\bigcup_i\pi^{-1}(u_i)$ iff there is an $i$ with $\pi(\omega)\in u_i$ iff $\pi(\omega)\in\bigcup_iu_i$, so $\bigcup_i\pi^{-1}(u_i)=\pi^{-1}\bigl(\bigcup_iu_i\bigr)$ with $\bigcup_iu_i$ open. \ts{6}{2}{38:51}\ts{6}{2}{39:15}\ts{6}{2}{39:38}\ts{6}{2}{40:09}\ts{6}{2}{40:33}\ts{6}{2}{41:04}\ts{6}{2}{41:32}\ts{6}{2}{41:55}\ts{6}{2}{42:18}\ts{6}{2}{42:45}\ts{6}{2}{43:14}\ts{6}{2}{43:44}\ts{6}{2}{44:13}
+        \end{itemize}
+        So $\mathcal O_{T^*M}$ is a topology.
+  \item \emph{The chart maps.} Out of a chart $(U,x)$ of $M$ one builds a chart of $T^*U$: the idea (a circle for $M$ with its tangent, here cotangent, spaces attached) is to give to $\omega\in T^*U$ the $2d$ real numbers consisting of the chart coordinates of the base point and the components of the covector,
+        \[
+          \xi^*_x(\omega):=\Bigl(x^1(\pi(\omega)),\dots,x^d(\pi(\omega)),\ \omega\bigl(\partial_1|_{\pi(\omega)}\bigr),\dots,\omega\bigl(\partial_d|_{\pi(\omega)}\bigr)\Bigr),
+        \]
+        $d=\dim M$, the components $\omega_{(x)i}=\omega(\partial/\partial x^i)$ being extracted by acting with $\omega$ on the basis vectors at the base point. The inverse sends $(\alpha^1,\dots,\alpha^d,\omega_1,\dots,\omega_d)$ to the covector $\omega_i\,\mathrm dx^i|_p\in T^*_pU$ at the point $p=x^{-1}(\alpha^1,\dots,\alpha^d)$: first reconstruct the base point from the first $d$ numbers, then the covector from its components by multiplying them with the basis $\mathrm dx^i|_p$ \ts{6}{2}{44:41}\ts{6}{2}{45:10}\ts{6}{2}{45:32}\ts{6}{2}{45:58}\ts{6}{2}{46:21}\ts{6}{2}{46:49}\ts{6}{2}{47:11}\ts{6}{2}{47:36}\ts{6}{2}{48:00}\ts{6}{2}{48:32}\ts{6}{2}{49:07}\ts{6}{2}{49:36}\ts{6}{2}{50:01}\ts{6}{2}{50:33}\ts{6}{2}{51:00}\ts{6}{2}{51:23}.
+  \item \emph{Transition maps.} For a second chart $(V,y)$ one reconstructs the covector from $(\alpha,\gamma)$ in the chart $x$ (the components being called $\gamma_j$ in the tutor's final notation, after he first called them $\omega_j$), then gives its chart image in $y$. The first $d$ numbers are the coordinates of the base point, $(y\circ x^{-1})(\alpha)$, a transition map of $M$. For the components one uses the transformation law of covector components (written with indices down): with $p=x^{-1}(\alpha)$,
+        \[
+          \omega_{(y)i}=\frac{\partial x^j}{\partial y^i}\Big|_p\,\omega_{(x)j},
+        \]
+        so the second half of the transition map is $\gamma\mapsto\bigl(\partial_i(x^j\circ y^{-1})\bigl((y\circ x^{-1})(\alpha)\bigr)\,\gamma_j\bigr)_i$ \ts{6}{2}{51:57}\ts{6}{2}{52:23}\ts{6}{2}{52:50}\ts{6}{2}{53:20}\ts{6}{2}{53:53}\ts{6}{2}{54:27}\ts{6}{2}{54:51}\ts{6}{2}{55:15}\ts{6}{2}{55:46}\ts{6}{2}{56:14}\ts{6}{2}{56:40}\ts{6}{2}{57:09}.
+  \item \emph{Smoothness.} The first $d$ components are chart transition maps of the base manifold, smooth since the atlas of $M$ is smooth. The second $d$ components are \emph{linear} combinations of the $\gamma_j$ whose coefficients depend on $\alpha$; these coefficients are the first derivatives of the transition map $x\circ y^{-1}$ (smooth), composed with the smooth map $y\circ x^{-1}$, so they are again smooth. So the transition maps are smooth, one has a smooth atlas of dimension $2d$, and $T^*M$ is a smooth manifold of dimension $2\dim M$ \ts{6}{2}{57:32}\ts{6}{2}{57:56}\ts{6}{2}{58:21}\ts{6}{2}{58:42}\ts{6}{2}{59:14}\ts{6}{2}{59:43}\ts{6}{2}{1:00:08}\ts{6}{2}{1:00:35}\ts{6}{2}{1:00:59}.
+\end{enumerate}
+\begin{coursenote}[The topology of the tutorial is the one criticised in the lecture]
+The topology $\{\pi^{-1}(U)\}$ checked above is the one the lecture used for $TM$, and its defect is the one flagged in the coursenote of \cref{sec:c06-tangent}: it is a topology, but not the one for which the charts $\xi_x$, $\xi^*_x$ are homeomorphisms (the tutor does not notice it). (Not said in the tutorial; the correct topology is the one generated by the charts.) The tutor also writes the transition law with the Jacobian $\partial x^j/\partial y^i$ (for the components of a covector); the formula written on the board has the indices in the other position in the transcription [?], and the form above is the standard one.
+\end{coursenote}
+This concludes the sixth exercise sheet \ts{6}{2}{1:00:59}.
 
 % ==================================================================
 \section*{Key concepts}
