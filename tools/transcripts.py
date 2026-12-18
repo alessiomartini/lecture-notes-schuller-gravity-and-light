@@ -47,7 +47,7 @@ for ch, v, lang, r, i in rows:
     vid = r['youtube']
     if not vid:
         continue
-    src, words = find_raw(RAWS, (f'{i:03d}-{vid}.{lang}*.json3',), f'{i:03d}-{vid}.whisper.txt')
+    src, words = find_raw(RAWS, (f'{i:03d}-{vid}.{lang}*.json3', f'{i:03d}-{vid}.de*.json3'), f'{i:03d}-{vid}.whisper.txt')
     if not src:
         continue
     write_transcript(MAT / f'transcripts/C{ch:02d}-V{v:02d}.txt',
