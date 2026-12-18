@@ -56,7 +56,7 @@
 - [x] Ch30 How quantizable matter gravitates: a practitioner's guide, arXiv:1402.6548 (same title as lecture 26)
 - [x] Ch31 Constructive gravity: foundations and applications (MG15 review), arXiv:2003.09726
 - [x] Ch32 Constructive gravity, Causal Fermion Systems 2025 talk (YouTube GE9wGmhRBe4, 29:43)
-- [ ] Ch33 Theories of Everything interview with Curt Jaimungal, 2025 (YouTube Bnh-UNrxYZg, 2:29:23, auto subtitles only)
+- [x] Ch33 Theories of Everything interview with Curt Jaimungal, 2025 (YouTube Bnh-UNrxYZg, 2:29:23, auto subtitles only)
 - [ ] Ch34 Saarland 2021 talk "Die Struktur der Raumzeit" (YouTube 2vef2GqLJ7M, German, 2:07:26)
 - [ ] Ch35 PIRSA 04110037 "Classical limit of quantum gravity in an accelerating universe" (2004, pirsa.org/04110037)
 
@@ -78,6 +78,7 @@ ef{ch:c12}.
 - Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
 ## Log
+- 2026-12-18: ch33 (TOE interview, YouTube Bnh-UNrxYZg) written from the auto captions, sections by topic (probability ports, constructive gravity, research and teaching, quantum gravity, freedom of research, string theory, formal vs conceptual, learning, blackboard, motivating examples, presence); the three extracts (Q51eYJUrCLk, ir8sNBM4CdQ, cH2QG9o-uJE) are cuts of the interview, listed in the Sources box with interview times; ch32: GSSW '12 = arXiv:1202.2991. Added row 33 to materials/videos.csv.
 - 2026-12-18: ch32 (CFS 2025 talk, YouTube GE9wGmhRBe4) written from the captions and the slides: game, Maxwell-implies-Einstein ladder, general case, construction equations, birefringence case study, solving, conclusions; formulas from slides (cited by page); no audience questions in the recording. Added row 32 to materials/videos.csv (gitignored) so videos.tex has 32@1.
 - 2026-12-13: ch31 (MG15 review, arXiv:2003.09726) written from the LaTeX source: all sections (intro with two examples, principal polynomials with Cartan-Kuranishi, kinematics, closure equations, solution techniques, applications); slips flagged in coursenotes (first beta coefficients of the example, sign of the Legendre map / positive energy cone, missing dot and variation sign, `lambda` in the massive relation); two exercises. Paper's equation numbers not reproduced (cited by section and name).
 - 2026-12-13: ch30 (practitioner's guide, arXiv:1402.6548) checked against the LaTeX source section by section (all ten steps, both case studies, conclusions, Apps. A-C present; no content was missing), `\verb` in the Appendix B coursenote replaced by `\texttt`, long displays of Step 9 and App. B split: paged build of ch30 has no Overfull or errors. ch08 line 246: 6pt Overfull remains.
