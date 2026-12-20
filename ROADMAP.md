@@ -27,26 +27,26 @@
 - [x] Ch10 tutorial 9 & 10: Metric Manifolds (section of chapter 10; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch11 L11 Symmetry
 - [x] Ch11 tutorial 11: Symmetries (section of chapter 11; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
-- [ ] Ch12 L12 Integration on manifolds
-- [ ] Ch12 tutorial 12: Integration (section of chapter 12; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch12 L12 Integration on manifolds
+- [x] Ch12 tutorial 12: Integration (section of chapter 12; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch13 L13 Spacetime
 - [x] Ch14 L14 Matter
 - [x] Ch15 L15 Einstein Gravity
 - [ ] Ch15 tutorial 14: sheet only, no video (section of chapter 15; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch16 L16 Optical Geometry I (lecturer: Werner, not Schuller)
 - [x] Ch17 L17 Optical Geometry II (lecturer: Werner, not Schuller)
-- [ ] Ch18 L18 Canonical Formulation of GR I (lecturer: Giulini, not Schuller)
-- [ ] Ch19 L19 Canonical Formulation of GR II (lecturer: Giulini, not Schuller)
-- [ ] Ch20 L20 Cosmology - The early epoch
+- [x] Ch18 L18 Canonical Formulation of GR I (lecturer: Giulini, not Schuller)
+- [x] Ch19 L19 Canonical Formulation of GR II (lecturer: Giulini, not Schuller)
+- [x] Ch20 L20 Cosmology - The early epoch
 - [x] Ch21 L21 Cosmology - The late epoch
 - [x] Ch21 tutorial 15: Cosmology (section of chapter 21; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch22 L22 Black Holes
 - [ ] Ch22 tutorial 13: Schwarzschild Spacetime (section of chapter 22; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
-- [ ] Ch23 L23 Penrose Diagrams
-- [ ] Ch23 tutorial 16: Diagrams (section of chapter 23; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
-- [ ] Ch24 L24 Perturbation Theory I
-- [ ] Ch25 L25 Perturbation Theory II
-- [ ] Ch25 tutorial 17: sheet only, no video (section of chapter 25; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch23 L23 Penrose Diagrams
+- [x] Ch23 tutorial 16: Diagrams (section of chapter 23; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch24 L24 Perturbation Theory I
+- [x] Ch25 L25 Perturbation Theory II
+- [x] Ch25 tutorial 17: sheet only, no video (section of chapter 25; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch26 L26 How quantizable matter gravitates
 - [x] Ch27 L27 Sources of gravitational waves (lecturer: Schutz, not Schuller)
 - [x] Ch28 L28 How to detect gravitational waves (lecturer: Schutz, not Schuller)
@@ -58,7 +58,7 @@
 - [x] Ch32 Constructive gravity, Causal Fermion Systems 2025 talk (YouTube GE9wGmhRBe4, 29:43)
 - [x] Ch33 Theories of Everything interview with Curt Jaimungal, 2025 (YouTube Bnh-UNrxYZg, 2:29:23, auto subtitles only)
 - [x] Ch34 Saarland 2021 talk "Die Struktur der Raumzeit" (YouTube 2vef2GqLJ7M, German, 2:07:26)
-- [ ] Ch35 PIRSA 04110037 "Classical limit of quantum gravity in an accelerating universe" (2004, pirsa.org/04110037)
+- [x] Ch35 PIRSA 04110037 "Classical limit of quantum gravity in an accelerating universe" (2004, pirsa.org/04110037)
 
 ## Idee
 
@@ -78,6 +78,7 @@ ef{ch:c12}.
 - Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
 ## Log
+- 2026-12-20: whisper (tools/whisper_missing.py, distil-large-v3, CPU) transcribed the 9 caption-less videos (L12, T12, L18-20, L23-25, PIRSA 2004); chapters 12, 18, 19, 20, 23, 24, 25, 35 written (one Sonnet agent each), with tutorials 12 and 16 and sheet 17; L18 recording starts mid-lecture, lecturer of 18-19 never named (probably Giulini [?]); stale "not written yet" pointers removed; full book builds with 0 errors, 0 undefined, 7 old Overfull (ch05, ch08, ch33 Sources box). All 35 chapters written.
 - 2026-12-18: ch34 (Saarland 2021 talk, YouTube 2vef2GqLJ7M, German captions) written: Kepler, Newton, Laplace and curved spaces, curved Newtonian spacetime as geodesic form, Maxwell, cones, black hole picture, field equations, gravitational waves, Q&A (dark matter, hyperbolicity, Penrose diagram, detection, QFT, quantum gravity). Added row 34 to materials/videos.csv; tools/transcripts.py now also globs de captions.
 - 2026-12-18: ch33 (TOE interview, YouTube Bnh-UNrxYZg) written from the auto captions, sections by topic (probability ports, constructive gravity, research and teaching, quantum gravity, freedom of research, string theory, formal vs conceptual, learning, blackboard, motivating examples, presence); the three extracts (Q51eYJUrCLk, ir8sNBM4CdQ, cH2QG9o-uJE) are cuts of the interview, listed in the Sources box with interview times; ch32: GSSW '12 = arXiv:1202.2991. Added row 33 to materials/videos.csv.
 - 2026-12-18: ch32 (CFS 2025 talk, YouTube GE9wGmhRBe4) written from the captions and the slides: game, Maxwell-implies-Einstein ladder, general case, construction equations, birefringence case study, solving, conclusions; formulas from slides (cited by page); no audience questions in the recording. Added row 32 to materials/videos.csv (gitignored) so videos.tex has 32@1.
