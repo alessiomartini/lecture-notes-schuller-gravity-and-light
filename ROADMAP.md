@@ -32,7 +32,7 @@
 - [x] Ch13 L13 Spacetime
 - [x] Ch14 L14 Matter
 - [x] Ch15 L15 Einstein Gravity
-- [ ] Ch15 tutorial 14: sheet only, no video (section of chapter 15; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch15 tutorial 14: sheet only, no video (section of chapter 15; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch16 L16 Optical Geometry I (lecturer: Werner, not Schuller)
 - [x] Ch17 L17 Optical Geometry II (lecturer: Werner, not Schuller)
 - [x] Ch18 L18 Canonical Formulation of GR I (lecturer: Giulini, not Schuller)
@@ -41,7 +41,7 @@
 - [x] Ch21 L21 Cosmology - The late epoch
 - [x] Ch21 tutorial 15: Cosmology (section of chapter 21; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch22 L22 Black Holes
-- [ ] Ch22 tutorial 13: Schwarzschild Spacetime (section of chapter 22; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
+- [x] Ch22 tutorial 13: Schwarzschild Spacetime (section of chapter 22; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch23 L23 Penrose Diagrams
 - [x] Ch23 tutorial 16: Diagrams (section of chapter 23; sheets: https://tales.mbivert.com/on-heraeus-winter-school-tutorials/)
 - [x] Ch24 L24 Perturbation Theory I
