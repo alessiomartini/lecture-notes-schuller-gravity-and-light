@@ -224,10 +224,10 @@ and five sequences of equations, for $N\ge2$ as printed,
 (7_N)\quad 0={}&\frac{\partial C_{B_1\dots B_N}}{\partial\partial^2_{(\alpha\beta|}\hat G^A}M^{A\,|\gamma)},\\
 (8_N)\quad 0={}&C_{AB_1\dots B_N}T^{A\,[\mu\nu]},\\
 (9_N)\quad 0={}&\frac{\partial C_{B_1\dots\widetilde{B_i}\dots B_N}}{\partial\partial^2_{\mu\nu}\hat G^{B_a}}-\frac{\partial C_{B_1\dots B_{N-1}}}{\partial\partial^2_{\mu\nu}\hat G^{B_N}},\\
-(10_N)\quad 0={}&(N+1)!\,C_{AB_1\dots B_N}U^{A\,(\alpha\beta)}-N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial_{(\beta|}\hat G^A}M^{A\,|\alpha)}-2N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial^2_{(\beta|\gamma}\hat G^A}\partial_\gamma M^{A\,|\alpha)}\\
+(10_N)\quad 0={}&(N+1)!\,C_{AB_1\dots B_N}U^{A\,(\alpha\beta)}-N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial_{(\beta|}\hat G^A}M^{A\,|\alpha)}\\&-2N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial^2_{(\beta|\gamma}\hat G^A}\partial_\gamma M^{A\,|\alpha)}\\
 &-(N-2)(N-1)!\frac{\partial C_{B_1\dots B_{N-1}}}{\partial\partial^2_{\alpha\beta}G^{B_N}},\\
-(11_N)\quad 0={}&(N+1)!\,C_{AB_1\dots B_N}\bigl(S^{A\,\alpha}+2\partial_\mu T^{A\,[\mu\alpha]}\bigr)+(N+1)!\,\partial_\mu C_{AB_1\dots B_N}T^{A\,[\mu\alpha]}-NN!\,Q_{(B_1}{}^{M\,\alpha}C_{B_2\dots B_N)M}\\
-&+N!\frac{C_{B_1\dots B_N}}{\partial\hat G^A}M^{A\,\alpha}+N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial_\gamma\hat G^A}\partial_\gamma M^{A\,\alpha}+N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial^2_{\gamma\delta}\hat G^A}\partial^2_{\gamma\delta}M^{A\,\alpha}\\
+(11_N)\quad 0={}&(N+1)!\,C_{AB_1\dots B_N}\bigl(S^{A\,\alpha}+2\partial_\mu T^{A\,[\mu\alpha]}\bigr)\\&+(N+1)!\,\partial_\mu C_{AB_1\dots B_N}T^{A\,[\mu\alpha]}-NN!\,Q_{(B_1}{}^{M\,\alpha}C_{B_2\dots B_N)M}\\
+&+N!\frac{C_{B_1\dots B_N}}{\partial\hat G^A}M^{A\,\alpha}+N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial_\gamma\hat G^A}\partial_\gamma M^{A\,\alpha}\\&+N!\frac{\partial C_{B_1\dots B_N}}{\partial\partial^2_{\gamma\delta}\hat G^A}\partial^2_{\gamma\delta}M^{A\,\alpha}\\
 &+(N-1)!\sum_{a=1}^N\frac{\partial C_{B_1\dots\widetilde{B_a}\dots B_N}}{\partial\partial_\alpha\hat G^{B_a}}-2(N-1)!\,\partial_\gamma\frac{\partial C_{B_1\dots B_{N-1}}}{\partial\partial^2_{\alpha\gamma}\hat G^{B_N}}.
 \end{align*}
 }
@@ -251,7 +251,7 @@ To find potentials that satisfy the master equations it helps enormously to impo
 Let $T^A{}_M$ denote the representation of the Jacobian of a coordinate change on the geometric fields $G^M$. The potentials are weight-one tensor densities, i.e.
 \begin{align*}
   C\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M),\partial\partial\partial(T^A_MG^M)\bigr)&=\det(T)\,C(G^A,\partial G^A,\partial\partial G^A,\partial\partial\partial G^A),\\
-  C_{B_1\dots B_N}\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M)\bigr)&=\det(T)\,T^{C_1}_{B_1}\cdots T^{C_N}_{B_N}\,C_{C_1\dots C_N}(G^A,\partial G^A,\partial\partial G^A).
+  C_{B_1\dots B_N}\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M)\bigr)\\&\qquad=\det(T)\,T^{C_1}_{B_1}\cdots T^{C_N}_{B_N}\,C_{C_1\dots C_N}(G^A,\partial G^A,\partial\partial G^A).
 \end{align*}
 The \emph{covariance equations} are the derivatives of these algebraic equations with respect to all orders of derivatives of the Jacobian that occur, from the highest down to the Jacobian itself, each evaluated at the identity transformation. The key idea is due to Rund. There are four sets of covariance equations for $C$ (third derivatives of $G$) and three sets for the $C_{B_1\dots B_N}$ (at most second derivatives). Together with the master equations they select automatically the solutions that are weight-one tensor densities.
 \end{definition}
