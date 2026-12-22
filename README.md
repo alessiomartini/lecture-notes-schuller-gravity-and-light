@@ -6,7 +6,7 @@ constructive-gravity talks and papers. One chapter per lecture, every point link
 
 - Videos: YouTube playlist of the Winter School (ids in `lecture-notes/videos.tex`).
 - Tutorial sheets: [re-hosted by mbivert](https://tales.mbivert.com/on-heraeus-winter-school-tutorials/); cited, linked and paraphrased only.
-- Build: `cd lecture-notes && python build.py all` (latexmk + scroll book `build/book.pdf`).
+- Build: `cd lecture-notes && python build.py all` (latexmk, A4 book `build/book.pdf`).
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).

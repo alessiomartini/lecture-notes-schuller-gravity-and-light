@@ -61,6 +61,7 @@
 - [x] Ch35 PIRSA 04110037 "Classical limit of quantum gravity in an accelerating universe" (2004, pirsa.org/04110037)
 
 ## Idee
+- [ ] HTML version of the notes with collapsible examples/proofs (not possible in a PDF)
 
 ## Decisioni e cose provate
 - Ch07: Schuller's index order slips and the sign in the normal-coordinates chart are flagged in coursenotes. Ch10: exercise 6 symmetries verification is in appA-exam.
@@ -78,6 +79,7 @@ ef{ch:c12}.
 - Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
 ## Log
+- 2026-12-22: layout back to A4, one column: no right column, examples/proofs inline, course notes (grey) and history (brown) as real PDF comments (margin icon, text in popup); scroll build dropped; abstract says how the notes were made.
 - 2026-12-20: whisper (tools/whisper_missing.py, distil-large-v3, CPU) transcribed the 9 caption-less videos (L12, T12, L18-20, L23-25, PIRSA 2004); chapters 12, 18, 19, 20, 23, 24, 25, 35 written (one Sonnet agent each), with tutorials 12 and 16 and sheet 17; L18 recording starts mid-lecture, lecturer of 18-19 never named (probably Giulini [?]); stale "not written yet" pointers removed; full book builds with 0 errors, 0 undefined, 7 old Overfull (ch05, ch08, ch33 Sources box). All 35 chapters written.
 - 2026-12-18: ch34 (Saarland 2021 talk, YouTube 2vef2GqLJ7M, German captions) written: Kepler, Newton, Laplace and curved spaces, curved Newtonian spacetime as geodesic form, Maxwell, cones, black hole picture, field equations, gravitational waves, Q&A (dark matter, hyperbolicity, Penrose diagram, detection, QFT, quantum gravity). Added row 34 to materials/videos.csv; tools/transcripts.py now also globs de captions.
 - 2026-12-18: ch33 (TOE interview, YouTube Bnh-UNrxYZg) written from the auto captions, sections by topic (probability ports, constructive gravity, research and teaching, quantum gravity, freedom of research, string theory, formal vs conceptual, learning, blackboard, motivating examples, presence); the three extracts (Q51eYJUrCLk, ir8sNBM4CdQ, cH2QG9o-uJE) are cuts of the interview, listed in the Sources box with interview times; ch32: GSSW '12 = arXiv:1202.2991. Added row 33 to materials/videos.csv.
