@@ -250,8 +250,8 @@ To find potentials that satisfy the master equations it helps enormously to impo
 \begin{definition}[New concepts: Covariance equations]\label{def:c30-cov}
 Let $T^A{}_M$ denote the representation of the Jacobian of a coordinate change on the geometric fields $G^M$. The potentials are weight-one tensor densities, i.e.
 \begin{align*}
-  C\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M),\partial\partial\partial(T^A_MG^M)\bigr)&=\det(T)\,C(G^A,\partial G^A,\partial\partial G^A,\partial\partial\partial G^A),\\
-  C_{B_1\dots B_N}\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M)\bigr)\\&\qquad=\det(T)\,T^{C_1}_{B_1}\cdots T^{C_N}_{B_N}\,C_{C_1\dots C_N}(G^A,\partial G^A,\partial\partial G^A).
+  &C\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M),\partial\partial\partial(T^A_MG^M)\bigr)\\&\qquad=\det(T)\,C(G^A,\partial G^A,\partial\partial G^A,\partial\partial\partial G^A),\\
+  &C_{B_1\dots B_N}\bigl(T^A_MG^M,\partial(T^A_MG^M),\partial\partial(T^A_MG^M)\bigr)\\&\qquad=\det(T)\,T^{C_1}_{B_1}\cdots T^{C_N}_{B_N}\,C_{C_1\dots C_N}(G^A,\partial G^A,\partial\partial G^A).
 \end{align*}
 The \emph{covariance equations} are the derivatives of these algebraic equations with respect to all orders of derivatives of the Jacobian that occur, from the highest down to the Jacobian itself, each evaluated at the identity transformation. The key idea is due to Rund. There are four sets of covariance equations for $C$ (third derivatives of $G$) and three sets for the $C_{B_1\dots B_N}$ (at most second derivatives). Together with the master equations they select automatically the solutions that are weight-one tensor densities.
 \end{definition}
@@ -695,7 +695,7 @@ By \cref{lem:c30-c} only $C_{0\dots0}$ and $C$ may depend on $g_\alpha$; by the 
 The most general gravitational Lagrangian that makes the matter equation $(i\gamma^a+W^a)D_a\Psi=0$ predictive and quantizable is, writing $K^{\alpha\beta}$ for the velocity of $P^{\alpha\beta}$ and $K$ for that of $\phi$, $\sqrt{-\det P}:=\sqrt{-\det P_{\alpha\beta}}$, $C_{\alpha\beta\gamma\delta}:=\frac18\bigl[P_{\alpha\gamma}P_{\beta\delta}+P_{\beta\gamma}P_{\alpha\delta}-2P_{\alpha\beta}P_{\gamma\delta}\bigr]$,
 \begin{align*}
   L={}&\sqrt{-\det P}\Bigl[2\frac{d^2a_1(\phi)}{d\phi^2}K^2-\frac12\frac{da_1(\phi)}{d\phi}K\,P_{\alpha\beta}K^{\alpha\beta}-a_1(\phi)\,C_{\alpha\beta\gamma\delta}K^{\alpha\beta}K^{\gamma\delta}\\
-  &\qquad+a_1(\phi)R-2\frac{da_1(\phi)}{d\phi}P^{\alpha\beta}\nabla_\alpha\nabla_\beta\phi+\sum_{N=1}^\infty C_{(N)}K^N+C_{(0)}\bigl(\phi,\nabla^\alpha\phi\nabla_\alpha\phi,g^\alpha\nabla_\alpha\phi,g_\alpha g^\alpha\bigr)\Bigr],
+  &\qquad+a_1(\phi)R-2\frac{da_1(\phi)}{d\phi}P^{\alpha\beta}\nabla_\alpha\nabla_\beta\phi\\&\qquad+\sum_{N=1}^\infty C_{(N)}K^N+C_{(0)}\bigl(\phi,\nabla^\alpha\phi\nabla_\alpha\phi,g^\alpha\nabla_\alpha\phi,g_\alpha g^\alpha\bigr)\Bigr],
 \end{align*}
 up to two summands linear in the velocities, $K^{\alpha\beta}$ and $K$, which do not influence the equations of motion. Here $a_1(\phi)$ and $C_{(0)}$ are freely specifiable functions ($a_1$ mediates the derivative coupling of $\phi$ to the metric $P^{\alpha\beta}$; a non-derivative coupling means $a_1=\text{const}$), and all $C_{(N)}:=C_{0\dots0}$ ($N$ zeros) are determined by them: with $\nabla^\alpha\phi\nabla_\alpha\phi=:\Omega$,
 \begin{align*}

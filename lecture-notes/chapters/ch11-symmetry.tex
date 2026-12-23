@@ -336,7 +336,11 @@ Tutorial 11, 0:59:57, \seg{11}{2}{video}, by a tutor, not Schuller. The sheet (S
           g^{\mathrm{ell}}_{12}=g^{\mathrm{ell}}_{21}&=(b^2-a^2)\sin\varphi\cos\varphi\sin\theta\cos\theta,\\
           g^{\mathrm{ell}}_{22}&=(a^2\sin^2\varphi+b^2\cos^2\varphi)\sin^2\theta,
         \end{align*}
-        (the tutor leaves the middle component as $a^2\cos\varphi\cos\theta(-\sin\varphi\sin\theta)+b^2\sin\varphi\cos\theta\sin\theta\cos\varphi$, which is the same). The full calculation is in \cref{app:c11-ellipsoid}. For $a=b=c=1$ one gets the round metric of chapter~\ref{ch:c10}; the formula is long but easy to compute: from a metric on $\R^3$ and an embedding one pulls the metric back \ts{11}{2}{26:53}\ts{11}{2}{27:35}\ts{11}{2}{28:59}\ts{11}{2}{30:45}\ts{11}{2}{31:27}\ts{11}{2}{32:09}\ts{11}{2}{33:54}\ts{11}{2}{34:37}\ts{11}{2}{35:20}.
+        (the tutor leaves the middle component as
+        \[
+          a^2\cos\varphi\cos\theta(-\sin\varphi\sin\theta)+b^2\sin\varphi\cos\theta\sin\theta\cos\varphi,
+        \]
+        which is the same). The full calculation is in \cref{app:c11-ellipsoid}. For $a=b=c=1$ one gets the round metric of chapter~\ref{ch:c10}; the formula is long but easy to compute: from a metric on $\R^3$ and an embedding one pulls the metric back \ts{11}{2}{26:53}\ts{11}{2}{27:35}\ts{11}{2}{28:59}\ts{11}{2}{30:45}\ts{11}{2}{31:27}\ts{11}{2}{32:09}\ts{11}{2}{33:54}\ts{11}{2}{34:37}\ts{11}{2}{35:20}.
   \item \emph{The algebra.} Check that $X_1,X_2,X_3$ of \cref{ex:c11-so3} form a Lie subalgebra of $\Gamma(TS^2)$ and find the structure constants. Act on a test function $f$ so as not to forget terms. For $[X_1,X_3]f=X_1(X_3f)-X_3(X_1f)$: $X_1X_3f=-\sin\varphi\,\partial_\theta\partial_\varphi f-\cot\theta\cos\varphi\,\partial_\varphi^2f$; for the second term the derivative $\partial_\varphi$ acts on the \emph{coefficients} too (product rule), giving $-\cos\varphi\,\partial_\theta f-\sin\varphi\,\partial_\varphi\partial_\theta f+\cot\theta\sin\varphi\,\partial_\varphi f-\cot\theta\cos\varphi\,\partial_\varphi^2f$. In the difference the second-derivative terms cancel (``these two guys are the same with another sign''), leaving
         \[
           [X_1,X_3]f=\cos\varphi\,\partial_\theta f-\cot\theta\sin\varphi\,\partial_\varphi f=X_2f,
