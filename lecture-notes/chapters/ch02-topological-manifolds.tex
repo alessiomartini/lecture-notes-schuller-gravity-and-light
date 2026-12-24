@@ -52,7 +52,7 @@ Schuller's philosophy: a bit of imprecise talk to give an idea, and then the pre
 A topological space $(M,\mathcal O)$ is called a \textbf{$d$-dimensional topological manifold} if for every point $p\in M$ there exist an open set
 $U\in\mathcal O$ with $p\in U$ and a map $x\colon U\to x(U)\subseteq\R^d$ (the same $d$) such that
 \begin{enumerate}
-  \item $x$ is invertible, i.e.\ there is an inverse map $x^{-1}\colon x(U)\to U$;
+  \item $x$ is invertible, i.e.\ there is an inverse map $x^{-1}\colon x(U)\to U$ [and $x(U)$ is an open subset of $\R^d$: not said in class, but it must be asked, see below];
   \item $x$ is continuous;
   \item $x^{-1}$ is continuous
 \end{enumerate}
@@ -69,7 +69,7 @@ Remarks, as given in class:
   \item The topology $\mathcal O$ is whatever it is: it need not be the standard one (and it can't be, since if $M$ is not $\R^d$ one does not even know how to define the standard
         topology). For every point there exists an open set containing it, together with an entire map, ``a lot of data whose existence I require'', which takes the points of the
         set bijectively to a subset of $\R^d$, continuous in both directions \ts{2}{1}{7:47}\ts{2}{1}{8:10}\ts{2}{1}{8:30}\ts{2}{1}{8:51}.
-  \item If $x$ is invertible with continuous inverse, then the pre-image of $U$ under $x^{-1}$ is $x(U)$; as $U$ is open, $x(U)$ is open in $\R^d$
+  \item If $x$ is invertible with continuous inverse, then the pre-image of $U$ under $x^{-1}$ is $x(U)$; as $U$ is open, $x(U)$ is open in $\R^d$ [this only shows that $x(U)$ is open in itself; that it is open in $\R^d$ has to be part of the definition, otherwise every subset of $\R^d$, also the branching line below, would be a manifold]
         \ts{2}{1}{9:12}\ts{2}{1}{9:32}.
 \end{itemize}
 
@@ -336,7 +336,7 @@ The first exercise is again multiple choice with three groups of questions: tick
   \item Continuity of a curve on a manifold can be checked with respect to an atlas: \textbf{true} (seen in the lecture) \ts{2}{2}{4:23}\ts{2}{2}{4:46}.
   \item An atlas can never contain only one chart: \textbf{false}, nonsense; an example will come later \ts{2}{2}{4:46}\ts{2}{2}{5:06}.
   \item If a function is continuous in one chart, it is continuous in every chart of a maximal atlas: \textbf{true} (the question is a little ambiguous): the function is continuous in another chart with overlap by the composition of continuous maps; one continues with further overlapping charts, so it
-        is continuous in all charts of a maximal atlas, restricting to charts that overlap \ts{2}{2}{5:06}\ts{2}{2}{5:32}\ts{2}{2}{5:52}\ts{2}{2}{6:13}.
+        is continuous in all charts of a maximal atlas, restricting to charts that overlap [on the overlap only: what the function does outside the first chart domain, the first chart cannot tell] \ts{2}{2}{5:06}\ts{2}{2}{5:32}\ts{2}{2}{5:52}\ts{2}{2}{6:13}.
 \end{itemize}
 
 \paragraph{(C) Further statements.}
@@ -398,7 +398,7 @@ Let $F_1=\{(m,n)\in\R^2\mid m^4+n^4=1\}$ with the subset topology of the standar
   \item Chart transition map $y\circ x^{-1}\colon x(U\cap V)\to y(U\cap V)$, continuous (\cref{def:c02-transition}); it encodes how to glue the charts (\cref{ex:c02-glue}).
   \item Manifold philosophy: define properties via chart representatives $x\circ\gamma$ and check independence of the chart (\cref{rem:c02-philosophy,prop:c02-curve-indep}).
   \item Maximal atlas, and restricted (differentiable) atlas as information (\cref{def:c02-maximal}).
-  \item Non-examples: branching line (\cref{ex:c02-nonex}); a finite set is never a manifold.
+  \item Non-examples: branching line (\cref{ex:c02-nonex}); a finite set is never a manifold of dimension $d\ge1$.
 \end{itemize}
 \end{keyconcepts}
 

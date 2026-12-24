@@ -34,12 +34,12 @@ That is a shame, because there are many interesting situations in general relati
 
 \subsection{Motivating example: the rotating sphere}\label{sec:c24-sphere}
 
-The example is the metric $g$ within (and around) a rotating sphere. Imagine empty space otherwise, and a sphere of matter of homogeneous density, total mass $M$, just sitting there. Being highly symmetric, maybe it can be solved. In Newtonian gravity the potential inside is zero or constant (``it does not make a difference'') and outside it goes like $1/R$ (the lecturer writes ``$1-1/R$''), following from the Poisson equation $\Delta\phi=\rho$ with $\rho$ the distribution \ts{24}{1}{2:44}\ts{24}{1}{3:17}\ts{24}{1}{3:43}\ts{24}{1}{4:09}.
+The example is the metric $g$ within (and around) a rotating sphere. Imagine empty space otherwise, and a sphere of matter of homogeneous density [a thin shell: only inside a shell is the Newtonian potential constant; inside a full ball it is quadratic], total mass $M$, just sitting there. Being highly symmetric, maybe it can be solved. In Newtonian gravity the potential inside is zero or constant (``it does not make a difference'') and outside it goes like $1/R$ (the lecturer writes ``$1-1/R$''), following from the Poisson equation $\Delta\phi=\rho$ with $\rho$ the distribution \ts{24}{1}{2:44}\ts{24}{1}{3:17}\ts{24}{1}{3:43}\ts{24}{1}{4:09}.
 
 Now let the sphere rotate with constant angular velocity. Newtonian theory predicts no change of the potential inside: the Poisson equation does not even feel the rotation, because for a homogeneous mass distribution all it knows is the unchanged distribution $\rho$. General relativity \emph{does} feel that the right-hand side is rotating: the $00$ component of the energy-momentum tensor contains, roughly speaking, $\rho$, but the mixed components $0\beta$ and $\alpha0$, and also $\alpha\beta$, feel the mass current. The current is stationary, but there is a current \ts{24}{1}{4:09}\ts{24}{1}{4:38}\ts{24}{1}{5:07}\ts{24}{1}{5:30}.
 
 \begin{coursenote}[Mach's principle and the fixed stars]
-Think of the sphere as the fixed stars far away, which Mach talks about, rotating. General relativity predicts that an inertial system is then one whose spatial frame rotates with them. Newtonian theory cannot do that; in general relativity it happens. This was one of Einstein's motivations in thinking about Mach's principle. ``That is a very complicated discussion'', whether Mach's principle is really implemented in general relativity and what Mach really said, but it goes very close to what is discussed here. \ts{24}{1}{5:30}\ts{24}{1}{5:58}\ts{24}{1}{6:28}
+Think of the sphere as the fixed stars far away, which Mach talks about, rotating. General relativity predicts that an inertial system is then one whose spatial frame is dragged along with them (in general only partly). Newtonian theory cannot do that; in general relativity it happens. This was one of Einstein's motivations in thinking about Mach's principle. ``That is a very complicated discussion'', whether Mach's principle is really implemented in general relativity and what Mach really said, but it goes very close to what is discussed here. \ts{24}{1}{5:30}\ts{24}{1}{5:58}\ts{24}{1}{6:28}
 \end{coursenote}
 
 The point: as soon as the thing rotates one does not immediately know how to solve the equations exactly, and one would love to extract the physics from situations like this, or from even more complicated ones. The theory to be developed is \textbf{perturbation theory}: perturbation of exact solutions \ts{24}{1}{6:28}\ts{24}{1}{6:55}.
@@ -242,7 +242,7 @@ Hence, after decomposing $\delta T_{ab}$ into scalar, solenoidal vector and TT t
 \ts{24}{1}{57:23}\ts{24}{1}{57:55}
 
 \begin{proof}[Argument given in class]
-$\delta g$ appears \emph{linearly} on the left-hand side, since this is linear perturbation theory: the left-hand side $\delta G_{ab}[g,\delta g]$ is the Einstein tensor expanded to first order, so the three types of perturbation never mix there. On the right-hand side one fiddles with $\delta T_{ab}$. In the motivating example:
+$\delta g$ appears \emph{linearly} on the left-hand side, since this is linear perturbation theory: the left-hand side $\delta G_{ab}[g,\delta g]$ is the Einstein tensor expanded to first order, so the three types of perturbation never mix there [linearity alone is not enough: it also needs a background without preferred directions or places, such as flat space or a homogeneous and isotropic universe]. On the right-hand side one fiddles with $\delta T_{ab}$. In the motivating example:
 \begin{itemize}
   \item putting a (non-rotating) shell means writing a little $\rho$ in the $00$ component of the energy-momentum tensor; it depends from point to point, so it is a \emph{scalar field}. It will at most switch on the scalar fields $A,B,C,E$ on the left; the other two types are never switched on;
   \item letting the shell rotate switches on a current, the mass current field; it looks like a rotational field, and a rotational field is divergence-free: a solenoidal vector field, which switches on at most the vector perturbations, totally separately from the shell itself;
@@ -318,7 +318,7 @@ Dots denote derivatives with respect to the time coordinate $x^0$. The lecturer 
   \]
   \item vector perturbations: one combination of $B_\alpha$ and $E_\alpha$ is gauge invariant,
   \[
-    \Theta_\alpha=B_\alpha-\dot E_\alpha;
+    \Theta_\alpha=B_\alpha-2\dot E_\alpha\ \text{(in class without the $2$, see chapter~\ref{ch:c25})};
   \]
   \item tensor perturbations: all the $E_{\alpha\beta}$ are gauge invariant.
 \end{enumerate}

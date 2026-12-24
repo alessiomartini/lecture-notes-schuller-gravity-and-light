@@ -280,7 +280,7 @@ Start with any chart $(V,y)$ with $P\in V$; generically the $\Gamma_{(y)}{}^i{}_
 (restricted to a neighbourhood of $0$ on which it is invertible, which exists by the inverse function theorem [not said in class]). ``On the chart you can do whatever you wish, this is just $\R^d$ to $\R^d$''; the numbers $\Gamma_{(y)}{}^i{}_{jk}(P)$ are the values at the fixed point $P$, hence constants. The product $\alpha^j\alpha^k$ is symmetric in $j,k$, so only the symmetric part of $\Gamma_{(y)}(P)$ enters automatically.
 Compute the first and second derivative of the chart transition map at $\alpha=0$, i.e.\ at the point $P$:
 \begin{align*}
-  \frac{\partial x^i}{\partial y^b}\Big|_P&=\delta^i_b+\Gamma_{(y)}{}^i{}_{(bk)}(P)\,\alpha^k\big|_{\alpha=0}\ &=\delta^i_b,\\
+  \frac{\partial x^i}{\partial y^b}\Big|_P&=\delta^i_b+\Gamma_{(y)}{}^i{}_{(bk)}(P)\,\alpha^k\big|_{\alpha=0}\\ &=\delta^i_b,\\
   \frac{\partial^2x^i}{\partial y^j\,\partial y^k}\Big|_P&=\tfrac12\bigl(\Gamma_{(y)}{}^i{}_{jk}+\Gamma_{(y)}{}^i{}_{kj}\bigr)(P)\\ &=\Gamma_{(y)}{}^i{}_{(jk)}(P),
 \end{align*}
 (the factor $2$ from the product rule cancels the $\tfrac12$). The first derivative is the identity matrix at $P$, so its inverse, $\partial y^i/\partial x^j|_P$, is also $\delta^i_j$ (the matrix of the inverse chart transition, ``you check on the last problem sheet''). Now use \cref{thm:c07-transf} in the form that expresses $\Gamma_{(y)}$ through $\Gamma_{(x)}$, evaluated at $P$, where all Jacobians are Kronecker deltas:
@@ -320,7 +320,7 @@ Tutorial 7, 0:57:28, \seg{7}{2}{video}, by a tutor, not Schuller. The sheet (She
 \begin{itemize}
   \item $\nabla_X$ is $C^\infty$-linear in $X$: \textbf{true}, as shown in the lecture (axiom 4) \ts{7}{2}{0:41}.
   \item $\nabla_X$ cannot be applied to a $(0,0)$ tensor field: \textbf{false}; $(0,0)$ tensor fields are functions and $\nabla_Xf=Xf$ \ts{7}{2}{1:01}\ts{7}{2}{1:24}.
-  \item $\nabla_X$ acts simply as the partial derivative if the manifold is flat: \textbf{false}. A flat manifold is one where the curvature vanishes everywhere, which is equivalent to the existence of charts of the atlas covering the whole manifold in which the connection coefficients vanish; but this does not mean that they vanish in \emph{every} chart: even on a flat manifold there are charts with non-vanishing coefficient functions, and there $\nabla$ is not the partial derivative \ts{7}{2}{1:45}\ts{7}{2}{2:07}\ts{7}{2}{2:27}.
+  \item $\nabla_X$ acts simply as the partial derivative if the manifold is flat: \textbf{false}. A flat manifold is one where the curvature vanishes everywhere, which (if there is also no torsion) is equivalent to the existence of charts of the atlas covering the whole manifold in which the connection coefficients vanish; but this does not mean that they vanish in \emph{every} chart: even on a flat manifold there are charts with non-vanishing coefficient functions, and there $\nabla$ is not the partial derivative \ts{7}{2}{1:45}\ts{7}{2}{2:07}\ts{7}{2}{2:27}.
   \item $\nabla_X$ applied to a smooth function is the gradient of the function: \textbf{false}; it is the gradient $\mathrm df$ \emph{applied to the vector field} $X$, since the gradient itself is an element of the cotangent space \ts{7}{2}{2:50}\ts{7}{2}{3:10}.
   \item $\nabla$ is uniquely fixed by choosing $(\dim M)^3$ many connection coefficient functions of an atlas: \textbf{true}; they carry three indices $a,b,c$ running from $1$ to $\dim M$, and once they are all chosen the action is fixed uniquely \ts{7}{2}{3:31}\ts{7}{2}{3:52}.
 \end{itemize}

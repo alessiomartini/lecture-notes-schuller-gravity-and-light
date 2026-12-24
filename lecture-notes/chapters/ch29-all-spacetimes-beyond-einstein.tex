@@ -350,9 +350,9 @@ so to lowest order one needs $\det_{M,N}\bigl(Q_{MN}^{i_1\dots i_s}\partial_{i_1
 (3) Taking into account higher orders in $\lambda$, the dispersion relation may or may not be modified in the high-frequency limit $\lambda\to0$. If it is modified the field equations are called \emph{massive}, otherwise \emph{massless}.
 
 \begin{example}[Klein--Gordon in flat spacetime]\label{ex:c29-KGflat}
-In a suitable chart the flat Klein--Gordon equation is $\eta^{ab}\partial_a\partial_b\Phi-m^2\Phi=0$, $m\ge0$. Inserting the ansatz gives
+In a suitable chart the flat Klein--Gordon equation is $\eta^{ab}\partial_a\partial_b\Phi+m^2\Phi=0$, $m\ge0$ (the paper prints $-m^2$ here; the lines below need the plus). Inserting the ansatz gives
 \begin{multline*}
-  -\eta^{ab}\partial_aS\partial_bS\,A_\lambda+\bigl[2i\eta^{ab}\partial_aS\partial_bA_\lambda+i\eta^{ab}\partial_a\partial_bA_\lambda\bigr]\lambda\\+\bigl[\eta^{ab}\partial_a\partial_bA_\lambda+m^2A_\lambda\bigr]\lambda^2=0.
+  -\eta^{ab}\partial_aS\partial_bS\,A_\lambda+\bigl[2i\eta^{ab}\partial_aS\partial_bA_\lambda+i\eta^{ab}(\partial_a\partial_bS)A_\lambda\bigr]\lambda\\+\bigl[\eta^{ab}\partial_a\partial_bA_\lambda+m^2A_\lambda\bigr]\lambda^2=0.
 \end{multline*}
 So to lowest order $S(x)=k_ax^a$ solves it for any covector with $\eta^{ab}k_ak_b=0$, and the equation reduces to
 \begin{gather*}
@@ -364,12 +364,12 @@ solved for arbitrary $\lambda$ by
 \]
 for a real constant $a$ and a covector $l$ with $\eta^{ab}l_al_b=0$, $\eta^{ab}l_ak_b\ne0$. To keep the amplitude real, absorb the phase into $S$:
 \[
-  S(x)=\Bigl(1+\frac{\lambda^2m^2}{2\eta^{ab}l_ak_b}\Bigr)k_cx^c,\qquad A(x)=a.
+  S(x)=k_cx^c+\frac{\lambda^2m^2}{2\eta^{ab}l_ak_b}\,l_cx^c,\qquad A(x)=a.
 \]
-Taking all orders of $\lambda$ into account one gets the dispersion relation $P(x,\partial S(x))=m^2$. So Klein--Gordon with $m=0$ is massless, with $m>0$ massive \obg{Lecture IV, Example}.
+Taking all orders of $\lambda$ into account one gets the dispersion relation $P(x,\partial S(x)/\lambda)=m^2$. So Klein--Gordon with $m=0$ is massless, with $m>0$ massive \obg{Lecture IV, Example}.
 \end{example}
 \begin{coursenote}[Slips in the printed example]
-The printed series has $I$ where the imaginary unit $i$ is meant. The printed expressions for $a_n$ and for $S$ were not rederived here; they are given as printed [?].
+The printed series has $I$ where the imaginary unit $i$ is meant. The expression for $a_n$ is right. Corrected here: the mass term, the second derivative of $S$ (printed on $A$), the correction to $S$ (printed along $k$ instead of $l$) and the factor $\lambda$ in the dispersion relation.
 \end{coursenote}
 
 \begin{definition}[New concepts: Massless momenta]\label{def:c29-null}
@@ -381,7 +381,7 @@ The set of massless momenta at $x\in M$ is the cone
 
 Remarks. (1) For technical precision one often uses the \emph{smooth subcone} $N_x^{\rm smooth}=\{k\in N_x\mid DP(x,k)\ne0\}$, where $DP$ is the derivative of the reduced $P$ along the cotangent fibre. (2) The cone $N_x$ is determined by $P(x,\cdot)$; conversely, it determines $P_x$ up to a constant factor. This is subtle but central, and follows from the real Nullstellensatz
 \[
-  \mathcal I(N_x)=\{\alpha P_x\mid\alpha\in\R\},
+  \mathcal I(N_x)=\{\alpha P_x\mid\alpha\text{ a polynomial on }T_x^*M\},
 \]
 valid for any reduced hyperbolic polynomial. Here $\mathcal I(S)$ is the set of all polynomials on $T^*_xM$ vanishing on $S\subset T^*_xM$. The Nullstellensatz is used shortly.
 
@@ -496,7 +496,7 @@ First one proves that bi-hyperbolicity implies
 \[
   \operatorname{closure}\bigl((C^\#_x)^+\bigr)\cap-\operatorname{closure}\bigl((C^\#_x)^+\bigr)=\{0\}.
 \]
-Let $k_0$ lie in both sets. By the definition of the dual cone, $X\cdot k_0\ge0$ and $X\cdot k_0\le0$ for all $X\in C^\#_x$, i.e.\ $X\cdot k_0=0$. Then the hyperbolicity cone $C^\#_x$ would lie in a plane (if $k_0\neq0$), contradicting its openness. Second, assume $N_x$ contains a plane. The first step puts $(C^\#_x)^+\setminus\{0\}$ strictly inside a half-space, which cannot hold a whole plane through the origin; thus a null plane would rule out the energy-distinguishing property. Third, this restricts $P$ to even degree. Suppose $\deg P$ were odd: then there would be an odd number of null sheets; but by homogeneity null sheets in a cotangent space come in pairs, each the point reflection of its partner, so at least one null hyperplane would be present, contradicting the second step.
+Let $k_0$ lie in both sets. By the definition of the dual cone, $X\cdot k_0\ge0$ and $X\cdot k_0\le0$ for all $X\in C^\#_x$, i.e.\ $X\cdot k_0=0$. Then the hyperbolicity cone $C^\#_x$ would lie in a plane (if $k_0\neq0$), contradicting its openness. Second, assume $N_x$ contains a plane. The first step puts $(C^\#_x)^+\setminus\{0\}$ strictly inside a half-space, which cannot hold a whole plane through the origin; thus a null plane would rule out the energy-distinguishing property. Third, this restricts $P$ to even degree. Suppose $\deg P$ were odd: then there would be an odd number of null sheets; but by homogeneity null sheets in a cotangent space come in pairs, each the point reflection of its partner, so at least one null hyperplane would be present, contradicting the second step. [An unpaired sheet need not be a plane, so the last step needs another argument, for dimension at least three: take $X\in C^\#_x$. On the plane of all $k$ with $X\cdot k=0$ the odd polynomial $P_x$ changes sign between $k$ and $-k$, so it has a zero $k\ne0$ there: a massless momentum whose energy is neither positive nor negative.]
 \end{proof}
 \begin{coursenote}[Notation in the proof]
 The paper uses the letter $x$ both for the point of $M$ and for the vectors in the dual-cone argument; the vectors are $X\in C^\#_x$. The steps are only sketched in the paper, as above.
@@ -552,7 +552,7 @@ For a bi-hyperbolic and energy-distinguishing $P$ the \emph{barrier function}
 \]
 is strictly convex and essentially smooth; this makes the \emph{Legendre map}
 \[
-  L_x:C_x\to L_x(C_x)\subset T_xM,\qquad L_x(q):=-D(\ln P)(x,q)
+  L_x:C_x\to L_x(C_x)\subset T_xM,\qquad L_x(q):=\tfrac1{\deg P}D(\ln P)(x,q)
 \]
 invertible, with
 \[
@@ -602,7 +602,7 @@ Using it twice, $\lambda f^L_x(\dot x)+\lambda\ln(\lambda\deg P)=-\lambda=-\exp\
 which is the claim.
 \end{proof}
 \begin{coursenote}[Normalisations in this proof]
-The proof is reproduced as printed. The normalisation of the Legendre map is not the same in all the formulas: with $L=-D\ln P$ and Euler's theorem one has $L_x(q)(q)=-\deg P$, whereas the proof uses $L^{-1}(\dot x)(\dot x)=1$ and $\dot x=(\lambda\deg P)L_x(q/m)$ (from $\dot x^a=\lambda\,\partial^a\ln P$ one would get $-\lambda L$). The structure of the argument, which is what matters, is: eliminate $q$ with the inverse Legendre map, then eliminate the multiplier $\lambda$ with its own equation, and use the homogeneity of $P^*$; I did not try to reconcile the constants [?]. The paper writes $L_x^{-1}(q)=-Df_x^L$ with $q$ where $X$ is meant.
+The proof is reproduced as printed. The paper prints the Legendre map as minus the derivative of ln P; the proof needs the factor 1/deg P used here, which gives L(q)(q) = 1 by Euler's theorem. The structure of the argument, which is what matters, is: eliminate $q$ with the inverse Legendre map, then eliminate the multiplier $\lambda$ with its own equation, and use the homogeneity of $P^*$. The paper writes $L_x^{-1}(q)=-Df_x^L$ with $q$ where $X$ is meant.
 \end{coursenote}
 
 Remarks. (1) The tangent bundle function $P^*$ is in general not a polynomial, but it is easily seen to be homogeneous of degree $\deg P$ (the map $L^{-1}$ is homogeneous of degree $-1$ and $P$ of degree $\deg P$). (2) The action is reparametrisation invariant, as it should be. Parametrisations with $P(x,L^{-1}(x,\dot x))=1$ along the curve are distinguished: for them
@@ -670,7 +670,7 @@ Resulting pattern of arrival at a detector, for massive particles emitted by a s
   \item $E_{1a}<E<E_{1b}$ (the particles are necessarily superluminal; above $E_{1b}$ the massive particle reverses direction after an emission): one detects either the superluminal particle with unchanged momentum (no massless particle was radiated) or an infraluminal massive particle whose momentum follows from the diagram of the decay as a function of the emitted momentum;
   \item $E_{1b}<E<E_2$ ($E_2$ is the largest energy for which at most one emission is possible): only unchanged superluminal particles can arrive, because an emitting particle would have its momentum reversed and end up in the stable region $m<E<E_{1a}$.
 \end{itemize}
-So the 1+1 model predicts a band of energies in which \emph{no} superluminal particle reaches the detector. The quantum decay rate on tensorial spacetimes is computable but outside the scope of the lectures.
+So the 1+1 model predicts a band of energies in which \emph{no} infraluminal particle reaches the detector (the paper prints ``superluminal'', against its own list). The quantum decay rate on tensorial spacetimes is computable but outside the scope of the lectures.
 
 \section{Lecture VIII: Spacetime dynamics}\label{sec:c29-L8}
 
@@ -737,7 +737,7 @@ Time evolution of observables on the geometric phase space is generated by the H
 \]
 where the \emph{superhamiltonian} $\hat{\mathcal H}$ and the \emph{supermomentum} $\hat{\mathcal D}$ are functionals of $(P^A,\pi_A)$ whose Poisson brackets reproduce the deformation algebra:
 \begin{align*}
-  \{\hat{\mathcal H}(A),\hat{\mathcal H}(B)\}&=\hat{\mathcal D}\bigl((\deg P-1)\,\hat P^{\alpha\beta}(A\partial_\beta B-B\partial_\beta A)\partial_\alpha\bigr),\\
+  \{\hat{\mathcal H}(A),\hat{\mathcal H}(B)\}&=\hat{\mathcal D}\bigl((\deg P-1)\,\hat P^{\alpha\beta}(B\partial_\beta A-A\partial_\beta B)\partial_\alpha\bigr),\\
   \{\hat{\mathcal D}(A^\alpha\partial_\alpha),\hat{\mathcal H}(B)\}&=\hat{\mathcal H}(A^\alpha\partial_\alpha B),\\
   \{\hat{\mathcal D}(A^\alpha\partial_\alpha),\hat{\mathcal D}(B^\beta\partial_\beta)\}&=\hat{\mathcal D}\bigl((A^\beta\partial_\beta B^\alpha-B^\beta\partial_\beta A^\alpha)\partial_\alpha\bigr).
 \end{align*}
@@ -800,7 +800,7 @@ The coefficients $G_A,G_{AB},G_{ABC},\dots$ of the local superhamiltonian of the
 \text{(II)}\quad 0={}&(N+1)!\,G_{AB_1\dots B_N}R^{A\alpha\beta}-N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial_{(\beta|}\hat P^A}M^{A|\alpha)}-2N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial^2_{(\beta|\gamma}\hat P^A}\partial_\gamma M^{A|\alpha)}\\
 &-(N-2)(N-1)!\,\frac{\partial G_{B_1\dots B_{N-1}}}{\partial\partial^2_{\alpha\beta}\hat P^{B_N}},\\
 \text{(III)}\quad 0={}&(N+1)!\,G_{AB_1\dots B_N}S^{A\alpha}+(N-1)!\sum_{a=1}^N\frac{\partial G_{B_1\dots\widetilde{B_a}\dots B_N}}{\partial\partial_\alpha\hat P^{B_a}}-2(N-1)!\,\partial_\gamma\frac{\partial G_{B_1\dots B_{N-1}}}{\partial\partial^2_{\alpha\gamma}\hat P^{B_N}}\\
-&+N!\,\frac{G_{B_1\dots B_N}}{\partial\hat P^A}M^{A\alpha}+N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial_\gamma\hat P^A}\partial_\gamma M^{A\alpha}+N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial^2_{\gamma\delta}\hat P^A}\partial^2_{\gamma\delta}M^{A\alpha}\\
+&+N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\hat P^A}M^{A\alpha}+N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial_\gamma\hat P^A}\partial_\gamma M^{A\alpha}+N!\,\frac{\partial G_{B_1\dots B_N}}{\partial\partial^2_{\gamma\delta}\hat P^A}\partial^2_{\gamma\delta}M^{A\alpha}\\
 &-N\,N!\,Q_{(B_1}{}^{M\alpha}G_{B_2\dots B_N)M},
 \end{align*}
 which also include the two \emph{symmetry conditions}

@@ -277,11 +277,11 @@ Matter dynamics satisfying (a)--(c) impose a kinematical interpretation on the g
   \]
   and it leads to the problem of inverting a non-linear velocity--momentum relation, solved by the Legendre map, $k=m\,\ell_x\bigl(\dot x/(\lambda\deg P^\#)\bigr)$ as printed. This gives the equivalent second-order action
   \[
-    S_{\rm massive}[x]=\int d\lambda\,P\bigl(\ell_{x(\lambda)}(\dot x(\lambda))\bigr)^{-1/\deg P^\#}.
+    S_{\rm massive}[x]=\int d\lambda\,P\bigl(\ell_{x(\lambda)}(\dot x(\lambda))\bigr)^{-1/\deg P}.
   \]
 \end{enumerate}
 \begin{recall}[Observers and the two particle actions]
-\cref{def:c29-observer}; massless particle in terms of $P$ and of $P^\#$: \cref{thm:c29-massless}; massive particle: \cref{thm:c29-massivepart} (where $P^*=P\circ L^{-1}$ plays the role of $P\circ\ell$ here, and the mass $m$ is in front).
+\cref{def:c29-observer}; massless particle in terms of $P$ and of $P^\#$: \cref{thm:c29-massless}; massive particle: \cref{thm:c29-massivepart} (where $P^*=(P\circ L^{-1})^{-1}$ plays the role of $(P\circ\ell)^{-1}$ here, and the mass $m$ is in front).
 \end{recall}
 \begin{coursenote}[The multiplier in the massive relation and the two sets of conventions]
 In the printed relation $k=m\,\ell_x(\dot x/(\lambda\deg P^\#))$ the symbol $\lambda$ is the curve parameter, which cannot appear inside a reparametrisation-invariant relation; presumably the multiplier $\mu$ is meant [?]. The paper also does not say that $\ell$ is homogeneous of degree $-1$ ($\ell(cX)=\ell(X)/c$), which is what makes the choice of the scale of $\dot x$ irrelevant for the action. The first-order massive action in chapter~\ref{ch:c29} is written differently; the two second-order actions agree in the metric case (next subsection).
@@ -309,7 +309,7 @@ and
 In the last action $x^a$ stands for $\dot x^a$ (the proper-time functional is $\int\sqrt{g_{ab}\dot x^a\dot x^b}\,d\lambda$).
 \end{coursenote}
 \begin{exercise}\label{ex:c31-GR}
-For $P^{ab}=g^{ab}$ with Lorentzian $g$ check (a) the two formulas for $\ell_x$ and $\ell_x^{-1}$ above, that they are inverse to each other and homogeneous of degree $-1$; (b) that $P(\ell_x(X))^{-1/\deg P^\#}=\sqrt{g_{ab}X^aX^b}$, so that the general massive action reduces to the proper time \rvw{Sec.~3, general relativity}.
+For $P^{ab}=g^{ab}$ with Lorentzian $g$ check (a) the two formulas for $\ell_x$ and $\ell_x^{-1}$ above, that they are inverse to each other and homogeneous of degree $-1$; (b) that $P(\ell_x(X))^{-1/\deg P}=\sqrt{g_{ab}X^aX^b}$, so that the general massive action reduces to the proper time \rvw{Sec.~3, general relativity}.
 \end{exercise}
 
 The general theory generalises these cornerstones to tensorial spacetimes, in a way informed by the matter dynamics one stipulates on the given spacetime. From this point of view, which the paper attributes to Einstein distilling the kinematical lesson of Maxwell dynamics into the structure of spacetime, the kinematical interpretation of a geometry $(M,G)$ cannot be extracted from, or assigned to, the geometry per se. Had one chosen, on the same Lorentzian manifold, not Klein--Gordon theory (or another standard model field) but, say, a Proca theory with a quartic self-interaction, one would have obtained a vastly different kinematical interpretation of the very same manifold. \emph{The kinematics impressed on a geometry follows only from the triple $(M,G,S_{\rm matter}[A,G))$}, an insight the paper says has been essentially ignored in the vast majority of attempts to construct theories of gravity beyond general relativity.
@@ -327,7 +327,7 @@ where $n(t,\sigma)$ is a covector field normal to the hypersurface and normalise
 \[
   n(t,\sigma)\bigl(e_\alpha(t,\sigma)\bigr)=0\qquad\text{and}\qquad P^\#_{X_t(\sigma)}\bigl(\ell^{-1}_{X_t(\sigma)}(n(t,\sigma))\bigr)=1.
 \]
-With this frame $e_a(t,\sigma)$ and its dual frame $\epsilon(t,\sigma)$ one projects the geometry $G$ to one-parameter families of tensor fields on $\Sigma$. For a $(1,3)$ tensor field there are eight such families, of valences $(0,0)$, $(0,1)$, $(0,1)$, $(0,2)$, $(1,0)$, $(1,1)$, $(1,1)$ and $(1,2)$,
+With this frame $e_a(t,\sigma)$ and its dual frame $\epsilon(t,\sigma)$ one projects the geometry $G$ to one-parameter families of tensor fields on $\Sigma$. For a $(1,2)$ tensor field there are eight such families, of valences $(0,0)$, $(0,1)$, $(0,1)$, $(0,2)$, $(1,0)$, $(1,1)$, $(1,1)$ and $(1,2)$,
 \[
   \mathbf g_t^{{}^p{}_{qr}}(\sigma)=G_{X_t(\sigma)}\bigl(\epsilon^p(t,\sigma),e_q(t,\sigma),e_r(t,\sigma)\bigr)
 \]
@@ -364,7 +364,7 @@ The paper calls the $\mathbf p_{t\,\alpha_1\dots\alpha_n}$ covariant tensors, bu
 
 With this preparation one computes the two coefficient functions $F^A{}_\mu{}^\gamma(\varphi)$ and $M^{A\gamma}(\varphi)$ of the countable set of linear homogeneous partial differential equations whose solutions are the gravitational actions causally consistent with the matter dynamics. The first is read off the right-hand side of
 \begin{equation}\label{eq:c31-F}
-  (\mathcal L_{\vec N}\hat g)^{\mathcal A}(\varphi)\,\frac{\partial\hat\varphi^A}{\partial g^{\mathcal A}}\bigl(\hat g(\varphi)\bigr)=:N^\mu\partial_\mu\varphi^A+\partial_\gamma N^\mu\,F^A{}_\mu{}^\gamma(\varphi),
+  (\mathcal L_{\vec N}\hat g)^{\mathcal A}(\varphi)\,\frac{\partial\hat\varphi^A}{\partial g^{\mathcal A}}\bigl(\hat g(\varphi)\bigr)=:N^\mu\partial_\mu\varphi^A-\partial_\gamma N^\mu\,F^A{}_\mu{}^\gamma(\varphi),
 \end{equation}
 with $\vec N$ any vector field on $\Sigma$ (so $F$ describes how the configuration fields transform under spatial diffeomorphisms, the Lie derivative of the parametrisation being the object). The second follows directly from
 \begin{equation}\label{eq:c31-M}
@@ -372,7 +372,7 @@ with $\vec N$ any vector field on $\Sigma$ (so $F$ describes how the configurati
 \end{equation}
 which is easily computed by expressing $\mathbf g^{\mathcal A}$ through the spacetime geometry $G$ (for which $\partial G/\partial\partial_\gamma X^a$ vanishes) and the relations
 \begin{align}
-  \frac{\partial e_0^m}{\partial\partial_\gamma X^a}&=\frac1{1-\deg P^\#}\,e^m_\sigma\,p^{\sigma\gamma}(\hat g(\varphi)),\notag\\
+  \frac{\partial e_0^m}{\partial\partial_\gamma X^a}&=\frac1{1-\deg P^\#}\,\epsilon^0_a\,e^m_\sigma\,p^{\sigma\gamma}(\hat g(\varphi)),\notag\\
   \frac{\partial e^m_\mu}{\partial\partial_\gamma X^a}&=\delta^m_a\delta^\gamma_\mu,\notag\\
   \frac{\partial\epsilon^0_m}{\partial\partial_\gamma X^a}&=-\epsilon^0_a\epsilon^\gamma_m,\notag\\
   \frac{\partial\epsilon^\mu_m}{\partial\partial_\gamma X^a}&=-\epsilon^\mu_a\epsilon^\gamma_m+\frac1{\deg P^\#-1}\,\epsilon^0_m\epsilon^0_a\,p^{\mu\gamma}(\hat g(\varphi)).\notag
@@ -470,6 +470,8 @@ Chapters~\ref{ch:c27} and~\ref{ch:c28}.
 \begin{coursenote}[Source of the references]
 The bibliography of the arXiv source lists all references twice (a first set, then a second with the arXiv numbers); the details used above (journal data and arXiv numbers) were taken from the second set. Wierzba's and M\"oller's master theses and D\"ull's PhD thesis are cited without a link; the contributions to the session (D\"ull, Wierzba, Stritzelberger, Tanzi, Werner) are cited by name only.
 \end{coursenote}
+
+\paragraph{Formulas corrected against the printed review.} The exponent $-1/\deg P$ (printed with $P^\#$) in the massive particle action; the valence $(1,2)$ (printed $(1,3)$) of the tensor field with eight projections; the sign in front of $\partial_\gamma N^\mu F^A{}_\mu{}^\gamma$, which has to agree with the closure equations; the missing factor $\epsilon^0_a$ in the derivative of $e_0$.
 
 \section*{Key concepts}
 \begin{keyconcepts}

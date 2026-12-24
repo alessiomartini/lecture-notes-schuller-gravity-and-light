@@ -104,7 +104,7 @@ they must \emph{close within} $T_pM$: the result has to lie in the specific subs
 \emph{(i) Scalar multiples.} Let $\gamma(\lambda_0)=p$. Define $\tau:=\gamma\circ\mu_\alpha$ with $\mu_\alpha\colon\R\to\R$, $\mu_\alpha(\lambda):=\alpha\lambda+\lambda_0$ (one runs through the old curve at $\alpha$ times the parameter speed; the parameter is shifted so that $\tau(0)=\gamma(\lambda_0)=p$; Schuller first uses $\lambda$ also for the
 multiplier, then switches to $\alpha$ and corrects the shift on the board). By the chain rule
 \[
-  \begin{aligned}v_{\tau,p}(f)&=(f\circ\gamma\circ\mu_\alpha)'(0)=(f\circ\gamma)'(\mu_\alpha(0))\cdot\mu_\alpha'(0)\&=(f\circ\gamma)'(\lambda_0)\cdot\alpha=\alpha\,v_{\gamma,p}(f).\end{aligned}
+  \begin{aligned}v_{\tau,p}(f)&=(f\circ\gamma\circ\mu_\alpha)'(0)=(f\circ\gamma)'(\mu_\alpha(0))\cdot\mu_\alpha'(0)\\&=(f\circ\gamma)'(\lambda_0)\cdot\alpha=\alpha\,v_{\gamma,p}(f).\end{aligned}
 \]
 So $\tau$ does the trick, and the construction needs no chart \ts{5}{1}{18:06}\ts{5}{1}{18:27}\ts{5}{1}{18:49}\ts{5}{1}{19:10}\ts{5}{1}{19:31}\ts{5}{1}{19:52}\ts{5}{1}{20:13}\ts{5}{1}{20:55}\ts{5}{1}{21:17}\ts{5}{1}{21:38}\ts{5}{1}{21:58}\ts{5}{1}{22:18}\ts{5}{1}{22:39}.
 
@@ -207,7 +207,7 @@ the numbers $\dot\gamma^i_x(0)$ are the components and so the maps $\partial/\pa
 
 \paragraph{The picture: polar coordinates and the bird.} The choice of a chart gives a choice of bases in the tangent spaces, which is ``fully irrelevant'': another chart would give another basis. Picture: vectors in the tangent spaces of the real world; map the points down by $x$, and pull the coordinate net back by $x^{-1}$.
 In polar coordinates (with $x^1=r$, $x^2=\varphi$, like the generalised coordinates of classical mechanics, apart from some slits) the vectors of a circular motion have components $(0,1),(0,1),\dots$ in the chart, ``it looks dramatically different from the world, and depends on the chart''. A bird flying in a circle is an objective reality;
-in a polar chart it runs along a \emph{straight} line, which it does not in reality. So the components of vectors depend heavily on the chart, and drawing the vectors in the chart (or ``up here'', in the world, with the chart's components) is a bad idea: one should only draw them in the chart; there is a velocity that the bird has, and in the chart it looks different \ts{5}{1}{57:35}\ts{5}{1}{58:21}\ts{5}{1}{58:44}\ts{5}{1}{59:05}\ts{5}{1}{59:26}\ts{5}{1}{59:46}\ts{5}{1}{1:00:09}\ts{5}{1}{1:00:29}\ts{5}{1}{1:00:50}\ts{5}{1}{1:01:10}\ts{5}{1}{1:01:31}.
+in a polar chart it runs along a \emph{straight} line, which it does not in reality. So the components of vectors depend heavily on the chart, and drawing the vectors in the chart (or ``up here'', in the world, with the chart's components) is a bad idea: chart components belong in the chart only; there is a velocity that the bird has, and in the chart it looks different \ts{5}{1}{57:35}\ts{5}{1}{58:21}\ts{5}{1}{58:44}\ts{5}{1}{59:05}\ts{5}{1}{59:26}\ts{5}{1}{59:46}\ts{5}{1}{1:00:09}\ts{5}{1}{1:00:29}\ts{5}{1}{1:00:50}\ts{5}{1}{1:01:10}\ts{5}{1}{1:01:31}.
 
 \begin{definition}[New concepts: chart-induced basis]\label{def:c05-inducedbasis}
 If $(U,x)$ is a chart in the smooth atlas, the elements $\dfrac{\partial}{\partial x^1}\Big|_p,\dots,\dfrac{\partial}{\partial x^d}\Big|_p$ of $T_pM$ are called the \textbf{chart-induced basis} of $T_pM$ (for $p\in U$).
@@ -358,7 +358,7 @@ Tutorial 5, 1:32:26, \seg{5}{2}{video}, by a tutor, not Schuller. The sheet (She
   \item The tangent space can be defined at every point $p\in M$: \textbf{true}; the definition restricts nothing \ts{5}{2}{4:30}\ts{5}{2}{4:53}\ts{5}{2}{5:17}.
   \item $T_pM$ is no real vector space because its elements are only tangent vectors: \textbf{false}; the lecture equipped it with the operations and checked the axioms \ts{5}{2}{5:17}\ts{5}{2}{5:41}\ts{5}{2}{6:02}.
   \item $T_pM$ admits a linear bijection to $\R^d$ with componentwise operations: \textbf{true}; it is a $d$-dimensional real vector space and every such one is isomorphic to $\R^d$ \ts{5}{2}{6:02}\ts{5}{2}{6:22}\ts{5}{2}{6:44}\ts{5}{2}{7:07}.
-  \item $T_pM$ has no tangent vector in common with $T_qM$ for $q\neq p$: \textbf{true}; the sets are defined by curves through $p$ and $q$ respectively \ts{5}{2}{7:07}\ts{5}{2}{7:28}.
+  \item $T_pM$ has no tangent vector (apart from the zero vector, if one is pedantic) in common with $T_qM$ for $q\neq p$: \textbf{true}; the sets are defined by curves through $p$ and $q$ respectively \ts{5}{2}{7:07}\ts{5}{2}{7:28}.
 \end{itemize}
 
 \paragraph{(C) Charts and bases.}
