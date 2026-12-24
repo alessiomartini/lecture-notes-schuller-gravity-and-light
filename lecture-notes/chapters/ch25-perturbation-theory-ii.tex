@@ -204,24 +204,24 @@ Vector perturbations come from solenoidal (divergence-free) vectors: $A=0$ and $
 
 The fields $A$ and $C$ do not change (they are zero anywhere). The changes are
 \[
-  \delta_\xi B_\alpha=\dot L_\alpha,\qquad \delta_\xi E_\alpha=L_\alpha .
+  \delta_\xi B_\alpha=\dot L_\alpha,\qquad \delta_\xi E_\alpha=\tfrac12L_\alpha\quad\text{[in class: }L_\alpha\text{]}.
 \]
 \ts{25}{1}{1:10:13}
 
 \begin{definition}[Gauge invariant of the vector perturbation]\label{def:c25-vector-gi}
 The combination
 \[
-  \Theta_\alpha=B_\alpha-\dot E_\alpha
+  \Theta_\alpha=B_\alpha-2\dot E_\alpha\quad\text{[in class: }B_\alpha-\dot E_\alpha\text{]}
 \]
-is gauge invariant: $\delta_\xi\Theta_\alpha=\dot L_\alpha-\dot L_\alpha=0$ (the dot can be taken out for the same reasons as before). There are \emph{three} gauge-invariant quantities, as $\alpha$ runs from $1$ to $3$ (``I should not say that there is only one''; for scalar perturbations there were two); two of them are independent, since $D^\alpha\Theta_\alpha=0$ [in class: three independent ones].
+is gauge invariant: $\delta_\xi\Theta_\alpha=\dot L_\alpha-2\cdot\tfrac12\dot L_\alpha=0$ (the dot can be taken out for the same reasons as before). There are \emph{three} gauge-invariant quantities, as $\alpha$ runs from $1$ to $3$ (``I should not say that there is only one''; for scalar perturbations there were two); two of them are independent, since $D^\alpha\Theta_\alpha=0$ [in class: three independent ones].
 \end{definition}
 \ts{25}{1}{1:10:48}\ts{25}{1}{1:11:20}\ts{25}{1}{1:11:50}
 
 \begin{coursenote}[Not said in class: the factor $2$ in the decomposition of $e_{\alpha\beta}$]
-With the convention $e_{\alpha\beta}=2D_{(\alpha}E_{\beta)}$ of \cref{thm:c24-helmholtz-e}, the formula of \cref{prop:c25-change} would give $\delta_\xi E_\alpha=\tfrac12L_\alpha$, not $L_\alpha$ as stated in class; then $B_\alpha-2\dot E_\alpha$ would be the invariant combination. The lecturer states $\delta_\xi E_\alpha=L_\alpha$ and $\Theta_\alpha=B_\alpha-\dot E_\alpha$ (as announced in \cref{thm:c24-gauge}); I follow the lecture and flag the possible missing factor as [?].
+With the convention $e_{\alpha\beta}=2D_{(\alpha}E_{\beta)}$ of \cref{thm:c24-helmholtz-e}, the formula of \cref{prop:c25-change} gives $\delta_\xi E_\alpha=\tfrac12L_\alpha$, not $L_\alpha$ as stated in class; so $B_\alpha-2\dot E_\alpha$ is the invariant combination. The lecturer states $\delta_\xi E_\alpha=L_\alpha$ and $\Theta_\alpha=B_\alpha-\dot E_\alpha$ (as announced in \cref{thm:c24-gauge}), which would be right for $e_{\alpha\beta}=D_{(\alpha}E_{\beta)}$.
 \end{coursenote}
 
-Again, for convenience one can fix a \emph{vector gauge}: set $E_\alpha=0$ (by $L_\alpha=-E_\alpha$); then $\Theta_\alpha=B_\alpha$ \ts{25}{1}{1:11:50}\ts{25}{1}{1:12:34}.
+Again, for convenience one can fix a \emph{vector gauge}: set $E_\alpha=0$ (by $L_\alpha=-2E_\alpha$); then $\Theta_\alpha=B_\alpha$ \ts{25}{1}{1:11:50}\ts{25}{1}{1:12:34}.
 
 \begin{proposition}[Vector perturbation of the Einstein tensor, as written in class]\label{prop:c25-vector-G}
 All components of $\delta G_{ab}$ other than $\delta G_{0\alpha}$ and $\delta G_{\alpha\beta}$ vanish, and
@@ -253,7 +253,7 @@ $\delta_\xi E_{\alpha\beta}=0$: for TT tensor perturbations there is no gauge pr
 \[
   -\ddot E_{\alpha\beta}+\Delta E_{\alpha\beta}=0 .
 \]
-So five components (two of them independent) satisfy a wave equation (this was already hinted at in chapter~\ref{ch:c24}, \emph{perturbing without perturbing the source}). In answer to a student: there are several polarisations, one also has to take into account that the tensor is divergence-free, and one can check what these gravitational waves are doing, and separate different modes; the lecturer guesses that Bernard Schutz will talk about this in great detail. In his lectures the perturbation might be called $\delta\eta$ or $h$ or $\epsilon$, in some coordinate system; \emph{but this is the justification:} it is gauge invariant truth. Without understanding the gauge-invariant quantities one could think that one just made a coordinate wave, choosing coordinates so that it looks like a wave. This shows that it is not in the coordinates: it is real and objective. ``This is the main application here: this says there exist gravitational waves. You learn this directly from perturbations of the vacuum.'' One could also have put on the right-hand side the energy-momentum tensor of a central star; then outside one gets the Schwarzschild solution instead of $\eta$, which is static, so of our assumed type, and gravitational waves can travel on a Schwarzschild background, described by the same equation. \ts{25}{1}{1:17:32}\ts{25}{1}{1:18:04}\ts{25}{1}{1:18:28}\ts{25}{1}{1:19:00}\ts{25}{1}{1:19:27}\ts{25}{1}{1:19:54}\ts{25}{1}{1:20:19}\ts{25}{1}{1:20:45}\ts{25}{1}{1:21:07}
+So five components (two of them independent) satisfy a wave equation (this was already hinted at in chapter~\ref{ch:c24}, \emph{perturbing without perturbing the source}). In answer to a student: there are several polarisations, one also has to take into account that the tensor is divergence-free, and one can check what these gravitational waves are doing, and separate different modes; the lecturer guesses that Bernard Schutz will talk about this in great detail. In his lectures the perturbation might be called $\delta\eta$ or $h$ or $\epsilon$, in some coordinate system; \emph{but this is the justification:} it is gauge invariant truth. Without understanding the gauge-invariant quantities one could think that one just made a coordinate wave, choosing coordinates so that it looks like a wave. This shows that it is not in the coordinates: it is real and objective. ``This is the main application here: this says there exist gravitational waves. You learn this directly from perturbations of the vacuum.'' One could also have put on the right-hand side the energy-momentum tensor of a central star; then outside one gets the Schwarzschild solution instead of $\eta$, which is static, so of our assumed type [static, but with $g_{00}\ne1$: not of the form $\mathrm dx^0\otimes\mathrm dx^0-\gamma$ used here, so the equation holds there only approximately, far from the star], and gravitational waves can travel on a Schwarzschild background, described by the same equation. \ts{25}{1}{1:17:32}\ts{25}{1}{1:18:04}\ts{25}{1}{1:18:28}\ts{25}{1}{1:19:00}\ts{25}{1}{1:19:27}\ts{25}{1}{1:19:54}\ts{25}{1}{1:20:19}\ts{25}{1}{1:20:45}\ts{25}{1}{1:21:07}
 \end{intuition}
 
 % ==================================================================
@@ -324,7 +324,7 @@ Tutorial 17 has no video; the sheet is at \url{https://tales.mbivert.com/heraeus
   \item Why is it cleverer to compute the changes before the Helmholtz--Hodge decomposition?
   \item For scalar perturbations: write the changes of $A,B,C,E$ and show that $\Psi=A+\dot B-\ddot E$ and $\Phi=C-\tfrac13\Delta E$ are invariant. Why can one not switch on only $A$?
   \item What is gauge fixing? Which gauge is the longitudinal gauge, what are $\Psi,\Phi$ in it, and why is it ``only for convenience''?
-  \item Vector and tensor perturbations: the invariants, how many components each has (three and five), and why tensor perturbations cannot be gauged away.
+  \item Vector and tensor perturbations: the invariants, how many components each has, and how many are independent (three and five; two and two), and why tensor perturbations cannot be gauged away.
   \item How does the wave equation for $E_{\alpha\beta}$ come out, and why does this show that gravitational waves are not a coordinate artifact?
   \item For the slowly rotating shell: what is $\delta T_{ab}$, which part is scalar and which vector, why must $\rho\,\Omega$ be small, and what does the scalar part give (Newton potential, linearised Schwarzschild, constant inside)?
 \end{enumerate}
