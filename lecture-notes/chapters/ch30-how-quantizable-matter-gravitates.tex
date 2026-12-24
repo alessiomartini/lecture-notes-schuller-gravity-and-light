@@ -470,7 +470,7 @@ The test matter dynamics are the field equations
 \]
 for a spinor field $\Psi$ on a four-dimensional smooth manifold with the geometry $(g,W)$: a metric $g$ of so far arbitrary but fixed signature $(p,q)$ (to be restricted considerably by bi-hyperbolicity in Step~4) and a vector field $W$. The spacetime $\gamma$-matrices are $\gamma^a=\gamma^IE^a_I$, with local frame fields $E_I$ such that $g^{ab}=\eta^{IJ}E^a_IE^b_J$ and flat matrices $\gamma^I$ satisfying $\{\gamma^I,\gamma^J\}=2\eta^{IJ}$, where $\eta=\mathrm{diag}(1,\dots,1,-1,\dots,-1)$ has the signature of $g$. A spin structure is assumed to exist (equivalent to the vanishing of the second Stiefel--Whitney class of the $g$-orthonormal frame bundle), and the spin covariant derivative is induced by the torsion-free spin connection,
 \[
-  {}^S\Gamma^I_{aJ}=-E^b_J\bigl(\partial_a\theta^I_b-\Gamma^c_{ab}\,,\theta^I_c\bigr),\qquad D_a=\partial_a-\frac i4\,{}^S\Gamma^I_{aJ}\,\eta_{IK}[\gamma^K,\gamma^J]
+  {}^S\Gamma^I_{aJ}=-E^b_J\bigl(\partial_a\theta^I_b-\Gamma^c_{ab}\,,\theta^I_c\bigr),\qquad D_a=\partial_a+\frac18\,{}^S\Gamma^I_{aJ}\,\eta_{IK}[\gamma^K,\gamma^J]
 \]
 on spinors (spinor indices suppressed), where $\Gamma^c_{ab}$ are the Christoffel symbols of $g^{ab}$ and the $\theta^I_b$ are the coframe fields dual to the $E^a_I$; the connection is antisymmetric with respect to $\eta^{IJ}$.
 \begin{coursenote}[A stray comma]
@@ -481,7 +481,7 @@ The printed connection has a comma between $\Gamma^c_{ab}$ and $\theta^I_c$, whi
 
 Act on the equation from the left with $(i\gamma^JE^b_J-W^b)D_b$:
 \[
-  -\bigl(\gamma^J\gamma^IE^b_JE^a_I+W^aW^b-i\gamma^JE^b_JW^a+i\gamma^IE^a_IW^b\bigr)D_bD_a\Psi+i\gamma^JE^b_J(D_bW^a)D_a\Psi=0.
+  -\bigl(\gamma^J\gamma^IE^b_JE^a_I+W^aW^b-i\gamma^JE^b_JW^a+i\gamma^IE^a_IW^b\bigr)D_bD_a\Psi+\bigl(i\gamma^JE^b_J-W^b\bigr)(D_bW^a)D_a\Psi=0.
 \]
 In the highest-derivative terms the two imaginary contributions cancel (partial derivatives commute), and the Clifford algebra turns $\gamma^J\gamma^IE^b_JE^a_I$ into $g^{ab}$: the principal tensor is
 \[
@@ -560,14 +560,14 @@ and take as unconstrained hypersurface fields
 The coefficients of the redefined fields follow from those of the original projections by the product and chain rules; for $M$ this is the chain rule applied to the kinematical relation of \cref{def:c30-potentials}. One finds
 \begin{align*}
   M_{\rm redef}{}^{\alpha\beta\,\gamma}&=M^{\alpha\beta\,\gamma}-\frac{(-1)}{(1-g)^2}M^{00\,\gamma}g^\alpha g^\beta+\frac{2}{1-g}g^{(\alpha}M^{|0|\beta)\,\gamma}=\dots=0,\\
-  M_{\rm redef\,\alpha}{}^\gamma&=\frac{1}{(1-g)^2}M^{00\,\gamma}P_{\alpha\delta}g^\delta+\frac{1}{1-g}P_{\alpha\sigma}P_{\delta\rho}M_{\rm redef}^{\sigma\rho\,\gamma}g^\delta-\frac{1}{1-g}P_{\alpha\delta}M^{0\delta\,\gamma}\\
+  M_{\rm redef\,\alpha}{}^\gamma&=-\frac{1}{(1-g)^2}M^{00\,\gamma}P_{\alpha\delta}g^\delta+\frac{1}{1-g}P_{\alpha\sigma}P_{\delta\rho}M_{\rm redef}^{\sigma\rho\,\gamma}g^\delta-\frac{1}{1-g}P_{\alpha\delta}M^{0\delta\,\gamma}\\
   &=\dots=P^{\gamma\mu}g_\mu g_\alpha+\delta^\gamma_\alpha,\\
   M_{\rm redef}{}^\gamma&=\dots=0,
 \end{align*}
 the vanishing of the first and third and the simple form of the second being the reason for the redefinition, and
 \begin{align*}
   U_{\rm redef}{}^{\alpha\beta\,\rho\chi}&=U^{\alpha\beta\,\rho\chi}+\frac{1}{(1-g)^2}U^{00\,\rho\chi}+\frac{2}{1-g}g^{(\alpha}U^{|0|\beta)\,\rho\chi}=-2P^{\chi(\alpha}P^{\beta)\rho},\\
-  U_{\rm redef\,\alpha}{}^{\rho\chi}&=\frac{1}{(1-g)^2}U^{00\,\rho\chi}P_{\alpha\delta}g^\delta+\frac{1}{1-g}P_{\alpha\mu}P_{\delta\nu}U^{\mu\nu\,\rho\chi}g^\delta-\frac{1}{1-g}P_{\alpha\delta}U^{0\delta\,\rho\chi}=\delta^\rho_\alpha P^{\chi\mu}g_\mu,\\
+  U_{\rm redef\,\alpha}{}^{\rho\chi}&=-\frac{1}{(1-g)^2}U^{00\,\rho\chi}P_{\alpha\delta}g^\delta+\frac{1}{1-g}P_{\alpha\mu}P_{\delta\nu}U^{\mu\nu\,\rho\chi}g^\delta-\frac{1}{1-g}P_{\alpha\delta}U^{0\delta\,\rho\chi}=\delta^\rho_\alpha P^{\chi\mu}g_\mu,\\
   U_{\rm redef}{}^{\rho\chi}&=\dots=0,
 \end{align*}
 \begin{align*}
@@ -584,7 +584,7 @@ the vanishing $T_{\rm redef}{}^{A\,[\mu\nu]}=0$, and finally
 \begin{align*}
   S_{\rm redef}{}^{\alpha\beta\,\mu}&=-P^{\mu\gamma}P^{\alpha\beta}{}_{,\gamma}+2P^{\gamma(\alpha}P^{\beta)\mu}{}_{,\gamma},\\
   S_{\rm redef}{}^{0\,\mu}&=-P^{\mu\gamma}\phi_{,\gamma},\\
-  S_{\rm redef\,\alpha}{}^\mu&=-2\delta^{(\mu}_\alpha P^{\nu\sigma)}{}_{,\nu}g_\sigma-2\delta^{(\mu}_\alpha P^{\nu\sigma)}g_{\sigma,\nu}-g_\alpha g^\mu\bigl(P^{\nu\beta}g_{\beta,\nu}+2g_\beta P^{\nu\beta}{}_{,\nu}\bigr)\\
+  S_{\rm redef\,\alpha}{}^\mu&=-2\delta^{(\mu}_\alpha P^{\nu)\sigma}{}_{,\nu}g_\sigma-2\delta^{(\mu}_\alpha P^{\nu)\sigma}g_{\sigma,\nu}-g_\alpha g^\mu\bigl(P^{\nu\beta}g_{\beta,\nu}+2g_\beta P^{\nu\beta}{}_{,\nu}\bigr)\\
   &\quad-g_{\alpha,\nu}\bigl(P^{\mu\sigma}P^{\nu\tau}g_\sigma g_\tau+2P^{\mu\nu}\bigr)+P^{\mu\nu}g_{\nu,\alpha}-g_\alpha P^{\mu\nu}{}_{,\nu}.
 \end{align*}
 \begin{coursenote}[Slips in Step 6]
@@ -694,7 +694,7 @@ By \cref{lem:c30-c} only $C_{0\dots0}$ and $C$ may depend on $g_\alpha$; by the 
 \begin{theorem}[The gravity underlying the $SO(p,q)$-violating Dirac equation]\label{thm:c30-dirac}
 The most general gravitational Lagrangian that makes the matter equation $(i\gamma^a+W^a)D_a\Psi=0$ predictive and quantizable is, writing $K^{\alpha\beta}$ for the velocity of $P^{\alpha\beta}$ and $K$ for that of $\phi$, $\sqrt{-\det P}:=\sqrt{-\det P_{\alpha\beta}}$, $C_{\alpha\beta\gamma\delta}:=\frac18\bigl[P_{\alpha\gamma}P_{\beta\delta}+P_{\beta\gamma}P_{\alpha\delta}-2P_{\alpha\beta}P_{\gamma\delta}\bigr]$,
 \begin{align*}
-  L={}&\sqrt{-\det P}\Bigl[2\frac{d^2a_1(\phi)}{d\phi^2}K^2-\frac12\frac{da_1(\phi)}{d\phi}K\,P_{\alpha\beta}K^{\alpha\beta}-a_1(\phi)\,C_{\alpha\beta\gamma\delta}K^{\alpha\beta}K^{\gamma\delta}\\
+  L={}&\sqrt{-\det P}\Bigl[2\frac{d^2a_1(\phi)}{d\phi^2}K^2-\frac{da_1(\phi)}{d\phi}K\,P_{\alpha\beta}K^{\alpha\beta}-a_1(\phi)\,C_{\alpha\beta\gamma\delta}K^{\alpha\beta}K^{\gamma\delta}\\
   &\qquad+a_1(\phi)R-2\frac{da_1(\phi)}{d\phi}P^{\alpha\beta}\nabla_\alpha\nabla_\beta\phi\\&\qquad+\sum_{N=1}^\infty C_{(N)}K^N+C_{(0)}\bigl(\phi,\nabla^\alpha\phi\nabla_\alpha\phi,g^\alpha\nabla_\alpha\phi,g_\alpha g^\alpha\bigr)\Bigr],
 \end{align*}
 up to two summands linear in the velocities, $K^{\alpha\beta}$ and $K$, which do not influence the equations of motion. Here $a_1(\phi)$ and $C_{(0)}$ are freely specifiable functions ($a_1$ mediates the derivative coupling of $\phi$ to the metric $P^{\alpha\beta}$; a non-derivative coupling means $a_1=\text{const}$), and all $C_{(N)}:=C_{0\dots0}$ ($N$ zeros) are determined by them: with $\nabla^\alpha\phi\nabla_\alpha\phi=:\Omega$,
@@ -711,9 +711,9 @@ up to two summands linear in the velocities, $K^{\alpha\beta}$ and $K$, which do
 
 \emph{An equation for $C$ alone.} $(10'')$ for $N=1$, $q=1$ gives $C_{\alpha\beta\,0}=\frac14P_{\gamma(\alpha}P_{\beta)\delta}\,\partial C/\partial\phi_{;\gamma\delta}$; $(11'')$ for $N=1$, $q=0$, with $C_{\alpha\beta}$ independent of $g_\rho$, reads $0=2C_{\alpha\beta\,0}\nabla^\beta\phi-\frac{\partial C}{\partial\phi_{;\rho\sigma}}{}^P\Gamma^{\tau\gamma}{}_{\rho\sigma\alpha\beta}\phi_{;\tau}-2\nabla_\gamma\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}$. Combined, with the explicit ${}^P\Gamma$ of (B6),
 \begin{multline*}
-  0=\frac{\partial C}{\partial\phi_{;\rho\sigma}}\bigl(\delta^\tau_{(\rho}P_{\sigma)(\alpha}\delta^\gamma_{\beta)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi\\-2\nabla_\mu\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}\qquad(*).
+  0=\frac{\partial C}{\partial\phi_{;\rho\sigma}}\bigl(\delta^\tau_{(\alpha}P_{\beta)(\rho}\delta^\gamma_{\sigma)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi\\-2\nabla_\mu\frac{\partial C}{\partial P^{\alpha\beta}{}_{,\mu\gamma}}\qquad(*).
 \end{multline*}
-By the symmetry condition the last term drops out: expanding the divergence, $\nabla_\mu\partial C/\partial P^{\alpha\beta}{}_{,\mu\gamma}=\partial^2C/\partial\phi\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\phi+\partial^2C/\partial\phi_{;\rho}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\phi+\partial^2C/\partial\phi_{;\rho\sigma}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\nabla_\sigma\phi$, and the third covariant derivative is rewritten by commutators as a symmetrised third derivative plus terms with $R_{\kappa\tau}\nabla^\nu\phi$ (the formula is printed in the paper). Comparing the powers of $\phi_{;\alpha\beta}$ and $R_{\alpha\beta}$, none of these terms depends explicitly on $g_\alpha$ (Lemma~\ref{lem:c30-c}). For example the coefficient of the cubic part $C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\phi_{;\rho\sigma}\phi_{;\mu\nu}\phi_{;\kappa\epsilon}$ has to satisfy $0=C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\bigl(\delta^\tau_{(\rho}P_{\sigma)(\alpha}\delta^\gamma_{\beta)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi$. The remaining terms are treated with the exhaustive ansatz
+By the symmetry condition the third-derivative part of the last term drops out: expanding the divergence, $\nabla_\mu\partial C/\partial P^{\alpha\beta}{}_{,\mu\gamma}=\partial^2C/\partial\phi\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\phi+\partial^2C/\partial\phi_{;\rho}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\phi+\partial^2C/\partial\phi_{;\rho\sigma}\,\partial P^{\alpha\beta}{}_{,\mu\gamma}\,\nabla_\mu\nabla_\rho\nabla_\sigma\phi$, and the third covariant derivative is rewritten by commutators as a symmetrised third derivative plus terms with $R_{\kappa\tau}\nabla^\nu\phi$ (the formula is printed in the paper). Comparing the powers of $\phi_{;\alpha\beta}$ and $R_{\alpha\beta}$, none of these terms depends explicitly on $g_\alpha$ (Lemma~\ref{lem:c30-c}). For example the coefficient of the cubic part $C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\phi_{;\rho\sigma}\phi_{;\mu\nu}\phi_{;\kappa\epsilon}$ has to satisfy $0=C_{\rm cubic}^{\rho\sigma\mu\nu\kappa\epsilon}\bigl(\delta^\tau_{(\alpha}P_{\beta)(\rho}\delta^\gamma_{\sigma)}-P_{\rho(\alpha}P_{\beta)\sigma}P^{\tau\gamma}\bigr)\nabla_\tau\phi$. The remaining terms are treated with the exhaustive ansatz
 \begin{align*}
   C={}&\sqrt{-\det P}\Bigl[C_f\bigl(\phi,\nabla_\alpha\phi\nabla^\alpha\phi,g^\alpha\nabla_\alpha\phi,g^\alpha g_\alpha\bigr)\\&+R_{\alpha\beta}\bigl(a_1P^{\alpha\beta}+a_2\nabla^\alpha\phi\nabla^\beta\phi\bigr)\\
   &+\nabla_\alpha\nabla_\beta\phi\bigl(a_3P^{\alpha\beta}+a_4\nabla^\alpha\phi\nabla^\beta\phi\bigr)\\&+\nabla_\alpha\nabla_\beta\phi\nabla_\gamma\nabla_\delta\phi\bigl(a_5P^{\alpha\beta}P^{\gamma\delta}\\
@@ -730,7 +730,7 @@ where the $a_i$ are functions of $\phi$ and $\nabla_\alpha\phi\nabla^\alpha\phi$
 \end{multline*}
 where the brackets $\{\dots\}$ symmetrise the pairs $\rho\sigma$ and $\epsilon\kappa$ but not their individual indices; here $C_{\alpha\beta\,0}$ does not depend on $g_\alpha$ and $(10'')$, $N=2$, gives $C_{\alpha\beta\,B_1B_2}=0$. The second is $(11'')$ for $N=2$, $q=1$,
 \begin{multline*}
-  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{\partial C_0}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}\nabla_\tau\phi\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}},
+  0=\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{\partial C_0}{\partial\phi_{;\mu\nu}}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}\nabla_\tau\phi\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}},
 \end{multline*}
 using $(9'')$ in the last term. The potential $C_0$ is eliminated by solving $(4'')$,
 \begin{multline*}
@@ -738,7 +738,7 @@ using $(9'')$ in the last term. The potential $C_0$ is eliminated by solving $(4
 \end{multline*}
 and inserted, where the second term in the brackets vanishes by the general form of $C$ above:
 \begin{multline*}
-  0=\frac{C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}U^{\xi\delta\,\psi\zeta}\nabla_\tau\phi\nabla_\psi\phi\nabla_\zeta C_{\xi\delta}\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}}.
+  0=\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\beta}}-\frac{1}{\nabla_\rho\phi\nabla^\rho\phi}{}^P\Gamma^{\tau\beta}{}_{\mu\nu\rho\sigma}U^{\xi\delta\,\psi\zeta}\nabla_\tau\phi\nabla_\psi\phi\,\frac{\partial(\nabla_\zeta C_{\xi\delta})}{\partial\phi_{;\mu\nu}}\\-\nabla_\gamma\frac{\partial C_{\rho\sigma}}{\partial\phi_{;\gamma\beta}}.
 \end{multline*}
 Writing out the divergence in $(4'')$: $C_{\rho\sigma}$ is at most linear in $R_{\alpha\beta}$ and at most quadratic in $\phi_{;\alpha\beta}$, with no mixed terms, for the same reason as above. These two equations then give the preliminary result
 \begin{align*}
@@ -872,7 +872,7 @@ with the inverse formulas
 \begin{align}
   \phi_{,\rho\sigma}&=\phi_{;\rho\sigma}+\Gamma^\mu_{\rho\sigma}\phi_{;\mu},\tag{B18}\\
   g_{\alpha,\beta}&=g_{\alpha;\beta}+\Gamma^\mu_{\alpha\beta}g_\mu,\tag{B19}\\
-  g_{\alpha,\beta\gamma}&=g_{\alpha;(\beta\gamma)}+g_{\mu;\nu}\bigl[2\Gamma^\nu_{\alpha(\gamma}\delta^\mu_{\beta)}+\Gamma^\mu_{\gamma\beta}\delta^\nu_\alpha\bigr]\tag{B20}\\
+  g_{\alpha,\beta\gamma}&=g_{\alpha;(\beta\gamma)}+g_{\nu;\mu}\bigl[2\Gamma^\nu_{\alpha(\gamma}\delta^\mu_{\beta)}+\Gamma^\mu_{\gamma\beta}\delta^\nu_\alpha\bigr]\tag{B20}\\
   &\quad+\tfrac16g^\mu\Bigl[S_{\mu\alpha\beta\gamma}-R_{\alpha\beta\mu\gamma}-R_{\alpha\gamma\mu\beta}\tag{B21}\\
   &\qquad\qquad-2P_{\rho\sigma}\bigl(\Gamma^\rho_{\beta\gamma}\Gamma^\sigma_{\alpha\mu}+\Gamma^\rho_{\mu\beta}\Gamma^\sigma_{\gamma\alpha}+\Gamma^\rho_{\mu\gamma}\Gamma^\sigma_{\beta\gamma}\bigr)\Bigr].\tag{B22}
 \end{align}
@@ -894,14 +894,14 @@ The dependence of the $C_{(N)}$ on $\phi$ itself cannot be constrained and is ig
 \[
   C_{N+1}=\frac1\Omega\frac{N!}{(N+1)!}\Bigl[\frac{\partial C_{(N)}}{\partial\Psi}(\Omega+\Psi^2)+2\frac{\partial C_{(N)}}{\partial\xi}(\Psi+\xi\Psi)+2\Omega\frac{\partial C_{N-1}}{\partial\Omega}+\Psi\frac{\partial C_{N-1}}{\partial\Psi}\Bigr].
 \]
-If $C_{(N)}=0$ for $N\ge3$, the equation for $N=3$ integrates to $C_{(2)}=A(\xi)\Omega^{2n}\Psi^{-n}+B(\xi)$ with a constant $n$ and free functions $A$, $B$. Reinserting this into the equation for $N=2$ determines $C_{(1)}$, and both into $N=1$ gives $C_{(0)}$; the remaining unknown functions are fixed by inserting $C_{(1)}$ and $C_{(0)}$ in the recursion start. This leads to $n(n+1)(n+2)A(\xi)=0$, and one finds that $A=0$, $n=-1$ and $n=-2$ are equivalent. The most general solution for the part $L_2$ of the Lagrangian determined by the recursion and its start is then
+If $C_{(N)}=0$ for $N\ge3$, the equation for $N=3$ integrates to $C_{(2)}=A(\xi)\Omega^{n}\Psi^{-2n}+B(\xi)$ with a constant $n$ and free functions $A$, $B$. Reinserting this into the equation for $N=2$ determines $C_{(1)}$, and both into $N=1$ gives $C_{(0)}$; the remaining unknown functions are fixed by inserting $C_{(1)}$ and $C_{(0)}$ in the recursion start. This leads to $n(n+1)(n+2)A(\xi)=0$, and one finds that $A=0$, $n=-1$ and $n=-2$ are equivalent. The most general solution for the part $L_2$ of the Lagrangian determined by the recursion and its start is then
 \begin{align*}
   L_2={}&\sqrt{-\det P}\Bigl[\frac{a_3(\phi)}{1+g_\alpha g^\alpha}K^2+\frac{a_4(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}K^2+a_5(\phi)K^2\\
-  &+\frac{2a_3(\phi)}{1+g_\alpha g^\alpha}g^\beta\nabla_\beta\phi\,K+\frac{a_4(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}g^\beta\nabla_\beta\phi\,K+\frac{a_6(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}g^\beta\nabla_\beta\phi\,K\\
+  &+\frac{2a_3(\phi)}{1+g_\alpha g^\alpha}g^\beta\nabla_\beta\phi\,K+\frac{a_4(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}g^\beta\nabla_\beta\phi\,K+\frac{a_6(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}\,K\\
   &+\frac{a_3(\phi)}{1+g_\alpha g^\alpha}(g^\beta\nabla_\beta\phi)^2-\frac{a_4(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}\nabla^\beta\phi\nabla_\beta\phi+\frac{a_6(\phi)}{(1+g_\alpha g^\alpha)^{1/2}}g^\beta\nabla_\beta\phi\\
   &+a_5(\phi)\nabla^\beta\phi\nabla_\beta\phi+a_7(\phi)\Bigr].
 \end{align*}
-The last two lines are the most general $C_{(0)}$ leading to a Lagrangian at most quadratic in $K$; the free functions $a_3,\dots,a_7$ cannot be constrained further, so a sizeable class of gravity theories underpins the matter equation of Case study~II.
+[The exponents in $C_{(2)}$ and the $a_6K$ term are corrected against the recursion. The $a_4$ terms, as printed, do not solve it: $C_{(0)}=-\Omega/\sqrt{1+\xi}$ gives $C_{(1)}=\Psi/\sqrt{1+\xi}$, then $C_{(2)}=-1/(2\sqrt{1+\xi})$ and $C_{(3)}\ne0$; so $a_4=0$.] The last two lines are the most general $C_{(0)}$ leading to a Lagrangian at most quadratic in $K$; the free functions $a_3,\dots,a_7$ cannot be constrained further, so a sizeable class of gravity theories underpins the matter equation of Case study~II.
 
 \paragraph{A special case.} To see what happens to the variable $g_\alpha$ take $a_1\equiv-\kappa$, $a_3\equiv\mu$ constants and $a_4=\dots=a_7\equiv0$. Then
 \[
@@ -930,6 +930,8 @@ which is mathematically a massless scalar field minimally coupled to Einstein gr
 \begin{coursenote}[Checking the special case]
 (i) Restoring the factor $g^\beta\nabla_\beta\phi$ that the printed $L$ drops from the term $2\mu K/(1+g_\alpha g^\alpha)$ (it comes from $2a_3g^\beta\nabla_\beta\phi\,K/(1+g_\alpha g^\alpha)$ in $L_2$), the $\phi$-part of the Lagrangian is the perfect square $\mu\sqrt{-P}\,(K+g^\beta\nabla_\beta\phi)^2/(1+g_\alpha g^\alpha)$. (ii) Its Legendre transform in $K$ is $\pi^2(1+g_\alpha g^\alpha)/(4\mu\sqrt{-P})-\pi\,g^\beta\nabla_\beta\phi$: there is no term $(g^\beta\nabla_\beta\phi)^2$, so the printed term with $(\mu-1)^2/\mu$ does not follow for $\mu\ne1$ (the paper then sets $\mu=1$ anyway). (iii) With $\mu=1$ the constraint $\dot\pi^\alpha=0$ in the printed equation gives the printed $g_\alpha=2\sqrt{-P}\,\nabla_\alpha\phi/\pi$; I did not follow the substitution into $H$ and the cancellation of the divergence terms [?]. (iv) The $\kappa$ of this appendix is related to that of Case study~I by $\kappa_{\rm C}=1/(2\kappa_{\rm I})$: the Lagrangian here has $\kappa C_{\alpha\beta\gamma\delta}$ with $C_{\alpha\beta\gamma\delta}=\frac18[\dots]$ and $-\kappa R$, there $(16\kappa)^{-1}[\dots]$ and $-(2\kappa)^{-1}R$. (v) $C^{\alpha\beta\gamma\delta}$ here (without density) is the inverse supermetric of \cref{rem:c30-adm}, up to the density factor, in three dimensions.
 \end{coursenote}
+
+\paragraph{Formulas corrected against the printed paper.} Besides the slips named in the notes above: the factor and sign of the spin connection term in $D_a$; the term $-W^b(D_bW^a)D_a\Psi$ in the squared matter equation; the sign of the $1/(1-g)^2$ terms in $M_{\rm redef\,\alpha}{}^\gamma$ and $U_{\rm redef\,\alpha}{}^{\rho\chi}$; the symmetrisation in $S_{\rm redef\,\alpha}{}^\mu$; the coefficient of $K\,P_{\alpha\beta}K^{\alpha\beta}$ in the final Lagrangian ($1$, not $\frac12$, which agrees with the canonical form of $\sqrt{-g}\,a_1(\phi)R$); the index pairing in the equation $(*)$; the derivative with respect to $\phi_{;\mu\nu}$ in the equation for $C_{\rho\sigma}$; the index order in (B20); two terms in Appendix~C.
 
 \section*{Key concepts}
 \begin{keyconcepts}

@@ -112,7 +112,7 @@ So, a curve on the manifold can be called $k$ times continuously differentiable 
 To what degree do derivatives appear in physics? Is $C^2$ enough, maybe $C^3$ to be safe? There is a nice theorem by Whitney, quoted without proof, that says one need not worry \ts{4}{1}{31:55}\ts{4}{1}{32:16}\ts{4}{1}{32:43}.
 
 \begin{theorem}[Whitney]\label{thm:c04-whitney}
-Any $C^k$-atlas with $k\ge1$ of a (topological) manifold contains, as a subatlas which is still an atlas, a $C^\infty$-atlas
+Any maximal $C^k$-atlas with $k\ge1$ of a (topological) manifold contains, as a subatlas which is still an atlas, a $C^\infty$-atlas
 \ts{4}{1}{32:43}\ts{4}{1}{33:04}\ts{4}{1}{33:24}\ts{4}{1}{33:45}.
 \end{theorem}
 (Quoted without proof; Schuller first states it for ``$C^k$ manifolds'', a topological manifold on which there exists a $C^k$-atlas with $k\ge1$, and then reformulates it in terms of atlases ``because it is shorter and clearer''.)
@@ -178,7 +178,7 @@ the two chart transition maps are undergraduate $C^\infty$ and this is preserved
 
 Why bother about diffeomorphisms? If one looks at a manifold closely enough to see that it is a $C^\infty$ manifold, can one distinguish two $C^\infty$ manifolds using only that structure? Example: take the unit sphere $\{(m,n,p)\in\R^3\mid m^2+n^2+p^2=1\}$, embedded, with the topology pulled back from the standard topology of $\R^3$; one gets a topological manifold,
 and one can reduce the maximal atlas to a $C^\infty$ one (``I promise you you can''). Do the same with $5m^2+7n^2+18p^2=1$, an ellipsoid. Is there a diffeomorphism between them? Yes. Between the sphere and a sphere ``where I make a little edge in it'', folded a little? No: there is a homeomorphism (as topological manifolds they are the same),
-but as smooth manifolds they are not the same any more. ``It always depends at the level you look at it.'' The surface of a potato without folds is diffeomorphic to the surface of the Earth: at the level of smooth manifolds things do not have a \emph{shape} yet, apart from not having folds or edges; the shape comes only later
+but as smooth manifolds they are not the same any more. [Precisely: the folded sphere is not a smooth \emph{submanifold} of $\R^3$. Taken by itself, with any smooth atlas, it is diffeomorphic to the sphere, because in dimension $2$ there is only one smooth structure, see below.] ``It always depends at the level you look at it.'' The surface of a potato without folds is diffeomorphic to the surface of the Earth: at the level of smooth manifolds things do not have a \emph{shape} yet, apart from not having folds or edges; the shape comes only later
 \ts{4}{1}{52:39}\ts{4}{1}{52:59}\ts{4}{1}{53:19}\ts{4}{1}{53:40}\ts{4}{1}{54:00}\ts{4}{1}{54:22}\ts{4}{1}{54:42}\ts{4}{1}{55:03}.
 
 \subsection{How many smooth structures are there?}
@@ -199,7 +199,7 @@ Let $(M,\mathcal O)$ be a topological manifold of dimension $d$ that admits a sm
 in topology to prove this, so don't worry if you don't feel it; it is a deep result'' \ts{4}{1}{56:52}\ts{4}{1}{57:12}.
 
 Now four dimensions, ``which of course, as spacetime physicists, we are particularly interested in''. There are some partial results: for some compact manifolds (compactness is a topological notion; the surface of a sphere is compact but $\R^2$ is not) with, say, Betti number $18$ (also a topological notion)
-there are only finitely many choices or something like this, ``some very very special exceptions''; but generically, and particularly for \emph{non-compact} manifolds (``which is a real option for spacetime''), there exist \emph{uncountably infinitely many}, ``not only infinitely many 1, 2, 3, 4, 5, but so many like the real numbers that you can't even count them'':
+there are only finitely many choices or something like this, ``some very very special exceptions''; but generically, and particularly for \emph{non-compact} manifolds (``which is a real option for spacetime''), there exist [for non-compact ones only: a compact manifold has at most countably many] \emph{uncountably infinitely many}, ``not only infinitely many 1, 2, 3, 4, 5, but so many like the real numbers that you can't even count them'':
 there exist uncountably many different $C^\infty$-manifolds one can make out of a given topological manifold \ts{4}{1}{57:12}\ts{4}{1}{57:33}\ts{4}{1}{57:53}\ts{4}{1}{58:14}\ts{4}{1}{58:34}. ``That is just an existence proof. So that is a real problem: which one do you choose for physics?''
 
 \paragraph{Student question: is the finite number the same for all?} No. ``How finite? Two, three or ten? That does not matter. I don't know whether the proofs say anything about a definite number; probably not, because these could look very funny: some five-dimensional ones might have 20 and other five-dimensional manifolds might
@@ -212,7 +212,7 @@ they give the uniqueness of the smooth structure up to diffeomorphism in dimensi
 Whitney's theorem is from his 1936 paper on differentiable manifolds. (Not said in class.)
 \end{history}
 \begin{coursenote}[Finite in dimension $\ge5$]
-The finiteness for $d\ge5$ is, as far as it is known to the note-taker, a statement for \emph{compact} manifolds (surgery theory); Schuller states it for all topological manifolds of that dimension admitting a smooth structure. (Not said in class; to be checked [?].)
+The finiteness for $d\ge5$ is a statement for \emph{compact} manifolds (surgery theory); Schuller states it for all topological manifolds of that dimension admitting a smooth structure. For non-compact ones it fails: infinitely many separate copies of $S^7$, each with one of its $28$ structures, already give infinitely many. (Not said in class.)
 \end{coursenote}
 
 % ==================================================================
@@ -337,9 +337,9 @@ A short exercise, but important because it introduces a good notation. For $f\co
 \begin{itemize}
   \item Failure of the lift: $y\circ\gamma=(y\circ x^{-1})\circ(x\circ\gamma)$ with $y\circ x^{-1}$ only continuous (\cref{sec:c04-strategy}).
   \item $\star$-compatible charts, $\star$-atlas, $\star$-manifold (\cref{def:c04-compatible}); the classes $C^0,C^k,C^\infty,C^\omega$, complex.
-  \item Whitney: a $C^k$-atlas ($k\ge1$) contains a $C^\infty$-subatlas (\cref{thm:c04-whitney}); smooth manifold $(M,\mathcal O,\mathcal A)$ (\cref{def:c04-smooth}).
+  \item Whitney: a maximal $C^k$-atlas ($k\ge1$) contains a $C^\infty$-subatlas (\cref{thm:c04-whitney}); smooth manifold $(M,\mathcal O,\mathcal A)$ (\cref{def:c04-smooth}).
   \item Isomorphisms at each level of structure; diffeomorphism and $C^\infty$ maps via chart representatives $y\circ\phi\circ x^{-1}$ (\cref{def:c04-diffeo}).
-  \item Number of smooth structures up to diffeomorphism: $1$ for $d\le3$, finite for $d\ge5$, uncountably many in general for $d=4$ (\cref{thm:c04-count}).
+  \item Number of smooth structures up to diffeomorphism: $1$ for $d\le3$, finite for compact manifolds with $d\ge5$, uncountably many for some non-compact ones with $d=4$ (\cref{thm:c04-count}).
   \item Chart representatives of curves and functions and the chain rule in a chart (\cref{sec:t04-1}).
 \end{itemize}
 \end{keyconcepts}

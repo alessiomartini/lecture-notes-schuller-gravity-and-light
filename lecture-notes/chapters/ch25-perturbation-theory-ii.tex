@@ -136,7 +136,7 @@ With $\xi=(T,D^\alpha L)$ \cref{prop:c25-change} gives (the dot can be exchanged
   \delta_\xi C&=\tfrac13\Delta L,\\
   \delta_\xi E&=L.
 \end{align*}
-Here the changes of $B_\alpha=D_\alpha B$ and of $e_{\alpha\beta}$ are compared on both sides: $\delta_\xi b_\alpha=D_\alpha(\dot L-T)$ gives the change of $B$, and $\delta_\xi e_{\alpha\beta}=D_\alpha D_\beta L-\tfrac13\gamma_{\alpha\beta}\Delta L$ (the covariant derivatives do not commute in general, so the brackets matter) is $(D_\alpha D_\beta-\tfrac13\gamma_{\alpha\beta}\Delta)\,\delta_\xi E$, which gives the change of $E$. The change of a field under a chart change and the derivative in the chart can be exchanged because everything is tensorial: ``think of it as a difference''. In the divergence of $L^\mu$ the lecturer originally wrote $D_\mu L^\mu$, which for $L^\mu=D^\mu L$ is $\Delta L$.
+Here the changes of $B_\alpha=D_\alpha B$ and of $e_{\alpha\beta}$ are compared on both sides: $\delta_\xi b_\alpha=D_\alpha(\dot L-T)$ gives the change of $B$, and $\delta_\xi e_{\alpha\beta}=D_\alpha D_\beta L-\tfrac13\gamma_{\alpha\beta}\Delta L$ (on a scalar the two covariant derivatives commute, so no symmetrisation is needed) is $(D_\alpha D_\beta-\tfrac13\gamma_{\alpha\beta}\Delta)\,\delta_\xi E$, which gives the change of $E$. The change of a field under a chart change and the derivative in the chart can be exchanged because everything is tensorial: ``think of it as a difference''. In the divergence of $L^\mu$ the lecturer originally wrote $D_\mu L^\mu$, which for $L^\mu=D^\mu L$ is $\Delta L$.
 \ts{25}{1}{42:01}\ts{25}{1}{42:31}\ts{25}{1}{42:55}\ts{25}{1}{43:23}\ts{25}{1}{43:53}\ts{25}{1}{44:34}\ts{25}{1}{45:03}\ts{25}{1}{45:36}\ts{25}{1}{46:06}\ts{25}{1}{46:33}\ts{25}{1}{47:22}\ts{25}{1}{47:48}\ts{25}{1}{48:43}\ts{25}{1}{49:06}
 
 \begin{definition}[Gauge-invariant combinations of the scalar perturbation]\label{def:c25-scalar-gi}
@@ -179,12 +179,13 @@ In this gauge $\Psi$ is just $A$ and $\Phi$ is just $C$. So if one fixes the gau
 
 Finally the left-hand side of the perturbed equation $\delta G_{ab}=\delta T_{ab}$ (\cref{def:c24-linear}) can be written down. Choosing the longitudinal gauge, where $E$ and $B$ are zero (strictly: where one has found the transformations to make them zero), the components are greatly simplified. If one does not choose it the expressions are bigger, ``not interesting''.
 
-\begin{proposition}[Scalar perturbation of the Einstein tensor in the longitudinal gauge, as written in class]\label{prop:c25-scalar-G}
+\begin{proposition}[Scalar perturbation of the Einstein tensor in the longitudinal gauge; signs corrected]\label{prop:c25-scalar-G}
 \begin{align*}
-  \delta G_{00}&=2\Delta\Phi,\\
-  \delta G_{0\alpha}&=2D_\alpha\dot\Phi,\\
-  \delta G_{\alpha\beta}&=\Bigl(2\ddot\Phi-\tfrac23\Delta(\Psi+\Phi)\Bigr)\gamma_{\alpha\beta}+\Bigl(D_\alpha D_\beta-\tfrac13\gamma_{\alpha\beta}\Delta\Bigr)(\Psi+\Phi).
+  \delta G_{00}&=-2\Delta\Phi,\\
+  \delta G_{0\alpha}&=-2D_\alpha\dot\Phi,\\
+  \delta G_{\alpha\beta}&=-\Bigl(2\ddot\Phi-\tfrac23\Delta(\Psi+\Phi)\Bigr)\gamma_{\alpha\beta}-\Bigl(D_\alpha D_\beta-\tfrac13\gamma_{\alpha\beta}\Delta\Bigr)(\Psi+\Phi).
 \end{align*}
+[In class all three stand with the opposite overall sign. With the metric and $T_{ab}$ of this course ($G_{ab}=8\pi G\,T_{ab}$, $T_{00}=\rho>0$) the signs are these: check with the Schwarzschild solution below, where $\Phi=GM/r$. The same holds for the vector and the tensor part below.]
 \end{proposition}
 \ts{25}{1}{1:01:30}\ts{25}{1}{1:02:05}\ts{25}{1}{1:02:38}\ts{25}{1}{1:03:17}\ts{25}{1}{1:03:47}
 
@@ -212,7 +213,7 @@ The combination
 \[
   \Theta_\alpha=B_\alpha-\dot E_\alpha
 \]
-is gauge invariant: $\delta_\xi\Theta_\alpha=\dot L_\alpha-\dot L_\alpha=0$ (the dot can be taken out for the same reasons as before). There are \emph{three} gauge-invariant quantities, as $\alpha$ runs from $1$ to $3$ (``I should not say that there is only one''; for scalar perturbations there were two); they are independent.
+is gauge invariant: $\delta_\xi\Theta_\alpha=\dot L_\alpha-\dot L_\alpha=0$ (the dot can be taken out for the same reasons as before). There are \emph{three} gauge-invariant quantities, as $\alpha$ runs from $1$ to $3$ (``I should not say that there is only one''; for scalar perturbations there were two); two of them are independent, since $D^\alpha\Theta_\alpha=0$ [in class: three independent ones].
 \end{definition}
 \ts{25}{1}{1:10:48}\ts{25}{1}{1:11:20}\ts{25}{1}{1:11:50}
 
@@ -225,7 +226,7 @@ Again, for convenience one can fix a \emph{vector gauge}: set $E_\alpha=0$ (by $
 \begin{proposition}[Vector perturbation of the Einstein tensor, as written in class]\label{prop:c25-vector-G}
 All components of $\delta G_{ab}$ other than $\delta G_{0\alpha}$ and $\delta G_{\alpha\beta}$ vanish, and
 \[
-  \delta G_{0\alpha}=\tfrac12\Delta\Theta_\alpha,\qquad \delta G_{\alpha\beta}=D_{(\alpha}\dot\Theta_{\beta)} ,
+  \delta G_{0\alpha}=-\tfrac12\Delta\Theta_\alpha,\qquad \delta G_{\alpha\beta}=-D_{(\alpha}\dot\Theta_{\beta)} ,
 \]
 with only the gauge-invariant quantities appearing; this is quickly seen in the vector gauge.
 \end{proposition}
@@ -239,11 +240,11 @@ with only the gauge-invariant quantities appearing; this is quickly seen in the 
 ``These formulas are a little boring, but they are exactly what you need to solve problems, so they need to be written somewhere.'' Tensor perturbations come from TT tensors (divergence-free and trace-free with respect to $\gamma$; a student recalls what TT means and the lecturer confirms). Here $A=0$, $B_\alpha=0$, the only field non-zero is $E_{\alpha\beta}$, which is trace-free and divergence-free (the transcript says $a$ and $b$ vanish; and $c$ likewise). As before one has to check the general $T$ and $L$, but it turns out that for a TT tensor one can set both to zero: one starts evaluating the changes, reinserts, and effectively gets that \ts{25}{1}{1:14:31}\ts{25}{1}{1:14:59}\ts{25}{1}{1:15:32}\ts{25}{1}{1:16:03}.
 
 \begin{proposition}[Tensor perturbations are gauge invariant]\label{prop:c25-tensor-gi}
-$\delta_\xi E_{\alpha\beta}=0$: for TT tensor perturbations there is no gauge problem; they are unique and cannot be gauged away. The invariants are the $E_{\alpha\beta}$ themselves, ``just the same notation'': how many invariants? Five. The only non-vanishing component of the left-hand side is
+$\delta_\xi E_{\alpha\beta}=0$: for TT tensor perturbations there is no gauge problem; they are unique and cannot be gauged away. The invariants are the $E_{\alpha\beta}$ themselves, ``just the same notation'': how many invariants? ``Five'' [the trace-free part has five components, but being divergence-free takes away three: two are left, the two polarisations]. The only non-vanishing component of the left-hand side is
 \[
-  \delta G_{\alpha\beta}=-\ddot E_{\alpha\beta}+\Delta E_{\alpha\beta}
+  \delta G_{\alpha\beta}=\ddot E_{\alpha\beta}-\Delta E_{\alpha\beta}
 \]
-(with $\Delta$ acting on the tensor [?]; in the transcript the sign and the form of the second term are as heard).
+(with $\Delta$ acting on each component, for a flat background).
 \end{proposition}
 \ts{25}{1}{1:16:03}\ts{25}{1}{1:16:28}\ts{25}{1}{1:16:53}\ts{25}{1}{1:17:32}
 
@@ -252,7 +253,7 @@ $\delta_\xi E_{\alpha\beta}=0$: for TT tensor perturbations there is no gauge pr
 \[
   -\ddot E_{\alpha\beta}+\Delta E_{\alpha\beta}=0 .
 \]
-So five components satisfy a wave equation (this was already hinted at in chapter~\ref{ch:c24}, \emph{perturbing without perturbing the source}). In answer to a student: there are several polarisations, one also has to take into account that the tensor is divergence-free, and one can check what these gravitational waves are doing, and separate different modes; the lecturer guesses that Bernard Schutz will talk about this in great detail. In his lectures the perturbation might be called $\delta\eta$ or $h$ or $\epsilon$, in some coordinate system; \emph{but this is the justification:} it is gauge invariant truth. Without understanding the gauge-invariant quantities one could think that one just made a coordinate wave, choosing coordinates so that it looks like a wave. This shows that it is not in the coordinates: it is real and objective. ``This is the main application here: this says there exist gravitational waves. You learn this directly from perturbations of the vacuum.'' One could also have put on the right-hand side the energy-momentum tensor of a central star; then outside one gets the Schwarzschild solution instead of $\eta$, which is static, so of our assumed type, and gravitational waves can travel on a Schwarzschild background, described by the same equation. \ts{25}{1}{1:17:32}\ts{25}{1}{1:18:04}\ts{25}{1}{1:18:28}\ts{25}{1}{1:19:00}\ts{25}{1}{1:19:27}\ts{25}{1}{1:19:54}\ts{25}{1}{1:20:19}\ts{25}{1}{1:20:45}\ts{25}{1}{1:21:07}
+So five components (two of them independent) satisfy a wave equation (this was already hinted at in chapter~\ref{ch:c24}, \emph{perturbing without perturbing the source}). In answer to a student: there are several polarisations, one also has to take into account that the tensor is divergence-free, and one can check what these gravitational waves are doing, and separate different modes; the lecturer guesses that Bernard Schutz will talk about this in great detail. In his lectures the perturbation might be called $\delta\eta$ or $h$ or $\epsilon$, in some coordinate system; \emph{but this is the justification:} it is gauge invariant truth. Without understanding the gauge-invariant quantities one could think that one just made a coordinate wave, choosing coordinates so that it looks like a wave. This shows that it is not in the coordinates: it is real and objective. ``This is the main application here: this says there exist gravitational waves. You learn this directly from perturbations of the vacuum.'' One could also have put on the right-hand side the energy-momentum tensor of a central star; then outside one gets the Schwarzschild solution instead of $\eta$, which is static, so of our assumed type, and gravitational waves can travel on a Schwarzschild background, described by the same equation. \ts{25}{1}{1:17:32}\ts{25}{1}{1:18:04}\ts{25}{1}{1:18:28}\ts{25}{1}{1:19:00}\ts{25}{1}{1:19:27}\ts{25}{1}{1:19:54}\ts{25}{1}{1:20:19}\ts{25}{1}{1:20:45}\ts{25}{1}{1:21:07}
 \end{intuition}
 
 % ==================================================================
@@ -270,8 +271,9 @@ where $\rho$ is the mass distribution. In spacetime, drawn with one space dimens
 \]
 (the lecturer notes that $4\pi R^2$ sounds only like the surface, but there is a density, namely the delta function). The current $u^a$: for a slow rotation with angular velocity $\Omega$ one can take the $0$ component to be one (otherwise corrections are needed), and the spatial components $(-\Omega y,\ \Omega x,\ 0)$ [order of the entries as heard]. Then
 \[
-  \delta T_{00}=\rho,\qquad \delta T_{0\alpha}=\bigl(-\rho\Omega y,\ \rho\Omega x,\ 0\bigr),\qquad \delta T_{\alpha\beta}=\mathcal O(\Omega^2)\ \text{(neglected)} .
+  \delta T_{00}=\rho,\qquad \delta T_{0\alpha}=\bigl(\rho\Omega y,\ -\rho\Omega x,\ 0\bigr),\qquad \delta T_{\alpha\beta}=\mathcal O(\Omega^2)\ \text{(neglected)} .
 \]
+(the signs of $\delta T_{0\alpha}$ come from lowering the index).
 \ts{25}{1}{1:21:35}\ts{25}{1}{1:22:01}\ts{25}{1}{1:22:26}\ts{25}{1}{1:22:56}\ts{25}{1}{1:23:25}\ts{25}{1}{1:23:54}\ts{25}{1}{1:24:35}\ts{25}{1}{1:25:05}
 
 The assumption: the shell has very little mass (so $\rho$ is small) and rotates slowly (so $\Omega$ is small), hence the terms of order $\Omega^2$ are neglected and the remaining ones are linear. The density $\rho$ is a scalar: a scalar perturbation on the right-hand side. The current $\delta T_{0\alpha}$ is a vector field that is non-zero only where the shell is, vanishing inside and outside \ts{25}{1}{1:25:05}\ts{25}{1}{1:25:37}\ts{25}{1}{1:26:07}.
@@ -284,9 +286,9 @@ With these conditions linear perturbation theory applies. Does the vector field 
 
 \subsection{Scalar part}\label{sec:c25-shell-scalar}
 
-First the scalar perturbation, in the longitudinal gauge. From \cref{prop:c25-scalar-G}: $\delta G_{00}=2\Delta\Phi$, $\delta G_{0\alpha}=2D_\alpha\dot\Phi$ and $\delta G_{\alpha\beta}$ as there. On the right-hand side $\delta T_{\alpha\beta}$ is set to zero (to this order it is not there). The last equation implies directly that $\Phi=-\Psi$. A student then asks about the double dot: the $\ddot\Phi$ term in $\delta G_{\alpha\beta}$ must also vanish (``yes, because they are all independent, I guess''), so $\Phi$ is at most linear in time; a student remarks that the system is stationary, so should be constant in time. The lecturer: one should expect this to come \emph{out} of the equations rather than being put in, because \emph{a priori} the right-hand side allows the quantities to depend on time; ``you can guess the result, I agree with you, but I think it is important to see whether that needs to be put in or not'' \ts{25}{1}{1:27:37}\ts{25}{1}{1:28:08}\ts{25}{1}{1:28:39}\ts{25}{1}{1:29:11}\ts{25}{1}{1:29:40}\ts{25}{1}{1:30:12}\ts{25}{1}{1:30:52}\ts{25}{1}{1:31:21}\ts{25}{1}{1:31:52}.
+First the scalar perturbation, in the longitudinal gauge. From \cref{prop:c25-scalar-G}: $\delta G_{00}=-2\Delta\Phi$, $\delta G_{0\alpha}=-2D_\alpha\dot\Phi$ and $\delta G_{\alpha\beta}$ as there. On the right-hand side $\delta T_{\alpha\beta}$ is set to zero (to this order it is not there). The last equation implies directly that $\Phi=-\Psi$. A student then asks about the double dot: the $\ddot\Phi$ term in $\delta G_{\alpha\beta}$ must also vanish (``yes, because they are all independent, I guess''), so $\Phi$ is at most linear in time; a student remarks that the system is stationary, so should be constant in time. The lecturer: one should expect this to come \emph{out} of the equations rather than being put in, because \emph{a priori} the right-hand side allows the quantities to depend on time; ``you can guess the result, I agree with you, but I think it is important to see whether that needs to be put in or not'' \ts{25}{1}{1:27:37}\ts{25}{1}{1:28:08}\ts{25}{1}{1:28:39}\ts{25}{1}{1:29:11}\ts{25}{1}{1:29:40}\ts{25}{1}{1:30:12}\ts{25}{1}{1:30:52}\ts{25}{1}{1:31:21}\ts{25}{1}{1:31:52}.
 
-From the $00$ component, with the units reinstated ($\delta T_{00}=\rho$, with $4\pi G$ in front of it): $\Delta\Phi\propto 4\pi G\rho=\dfrac{GM}{R^2}\,\delta(r-R)$ [normalisation as heard; the factor $2$ against the Einstein tensor and the sign convention are not fixed in the transcript, [?]]. ``You know equations of this type from electrostatics'': $\Delta\Phi$ is a delta function; with the boundary condition that the field goes to zero at infinity (in polar coordinates) one gets two regions:
+From the $00$ component, with the units reinstated ($\delta T_{00}=\rho$, with $8\pi G$ in front of it): $-2\Delta\Phi=8\pi G\rho$, i.e.\ $\Delta\Phi=-4\pi G\rho=-\dfrac{GM}{R^2}\,\delta(r-R)$. ``You know equations of this type from electrostatics'': $\Delta\Phi$ is a delta function; with the boundary condition that the field goes to zero at infinity (in polar coordinates) one gets two regions:
 \begin{align*}
   \text{inside the sphere } (r<R):&\quad \Phi=\frac{GM}{R}\quad\text{(a constant, since $R$ is the fixed radius)},\\
   \text{outside } (r>R):&\quad \Phi=\frac{GM}{r}\quad\text{(not constant)}
@@ -297,7 +299,7 @@ up to a sign (``there is a minus in there because it goes up''): outside this is
 \[
   g=\Bigl(1-\frac{2GM}{r}\Bigr)\mathrm dx^0\otimes\mathrm dx^0-\Bigl(1+\frac{2GM}{r}\Bigr)\gamma_{\alpha\beta}\,\mathrm dx^\alpha\otimes\mathrm dx^\beta,
 \]
-and ``if you look very sharp'', linearising in $M$ (a minus sign in one place and an inverse in the other), this is the Schwarzschild solution. So what has been derived is the \emph{linearised Schwarzschild solution} outside; inside, the same expressions hold with a constant $R$ replacing $r$, and nothing really happens. (The signs of $\Psi,\Phi$ in the transcript do not close consistently with the sign of the Poisson equation above; the physical result stated, Newton potential outside and constant inside, and the final metric are as said in class [?].) \ts{25}{1}{1:35:15}\ts{25}{1}{1:35:52}\ts{25}{1}{1:36:21}\ts{25}{1}{1:36:44}\ts{25}{1}{1:37:12}
+and ``if you look very sharp'', linearising in $M$ (a minus sign in one place and an inverse in the other), this is the Schwarzschild solution. So what has been derived is the \emph{linearised Schwarzschild solution} outside; inside, the same expressions hold with a constant $R$ replacing $r$, and nothing really happens. (With the corrected sign of $\delta G_{00}$ all this is consistent: $\Phi=GM/r=-\Psi$, and $\Psi$ is the Newtonian potential.) \ts{25}{1}{1:35:15}\ts{25}{1}{1:35:52}\ts{25}{1}{1:36:21}\ts{25}{1}{1:36:44}\ts{25}{1}{1:37:12}
 
 Checking how particles move in this metric, that is, its geodesics, one sees the effect; the constant inside has no effect on geodesics, so ``you do not measure it''. A student asks whether these are observables: ``we never called them observables, but you may call them observables''; $\Psi$ and $\Phi$ are the objects standing in the metric, $+2\Psi$ and $+2\Phi$ [signs as in the lecture], and one can leave them undetermined, calculate geodesics and see their effect; if they are constant the effect on geodesics is nothing. So inside the shell particles are not impressed by the shell being there. \ts{25}{1}{1:37:12}\ts{25}{1}{1:37:48}\ts{25}{1}{1:38:13}
 

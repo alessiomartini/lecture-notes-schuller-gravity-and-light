@@ -78,7 +78,12 @@ ef{ch:c12}.
 
 - Ch26-28 (2026-11-22): ch26 captions end mid-sentence at 1:39:05; formulas on slides (deformation algebra, PDE system coefficients) are only described, marked [?]. Ch27: the estimate h ~ 1e-21 for a NS binary at 100 Mpc is not what the one-line bound gives (~1e-19), flagged in a coursenote. Ch28: coefficients of the three term relation were on a slide, only the structure is written. Mis-hearings: Lio = LIGO, Gio = GEO600, Rola = Rezzolla, Sazan = Sesana. Transcripts still missing for the lectures of ch12, ch18-20, ch23-25 (only the tutorials C08-V02 and C23-V02 exist).
 
+## Content review (formulas recomputed, statements and references checked)
+- Chapters reviewed so far: all (1-35), 2026-12-24. Slips of the lecturer or of the papers are corrected in square brackets or listed at the end of the chapter, slips of the notes directly.
+
 ## Log
+- 2026-12-24: content review started; stale cross-references resolved.
+- 2026-12-24: content review finished for all 35 chapters; every finding checked before correcting.
 - 2026-12-23: overfull lines fixed (ragged breaks between timestamp tags, xurl, wide equations split, no spaces between consecutive tags).
 - 2026-12-22: layout back to A4, one column: no right column, examples/proofs inline, course notes (grey) and history (brown) as real PDF comments (margin icon, text in popup); scroll build dropped; abstract says how the notes were made.
 - 2026-12-20: whisper (tools/whisper_missing.py, distil-large-v3, CPU) transcribed the 9 caption-less videos (L12, T12, L18-20, L23-25, PIRSA 2004); chapters 12, 18, 19, 20, 23, 24, 25, 35 written (one Sonnet agent each), with tutorials 12 and 16 and sheet 17; L18 recording starts mid-lecture, lecturer of 18-19 never named (probably Giulini [?]); stale "not written yet" pointers removed; full book builds with 0 errors, 0 undefined, 7 old Overfull (ch05, ch08, ch33 Sources box). All 35 chapters written.

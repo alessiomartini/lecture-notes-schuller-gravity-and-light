@@ -64,7 +64,7 @@ A \textbf{vector space} is a triple $(V,+,\cdot)$ consisting of
   \item an \textbf{s-multiplication}, a map $\cdot\colon\R\times V\to V$ (for a \emph{real} vector space; it takes a real number and a vector to a vector; it is not a multiplication between two vectors, which has nothing to do with the vector space structure.
         ``S'' may stand for scalar, but Schuller never uses that word)
 \end{enumerate}
-satisfying eight axioms. The first four concern the addition only (``K, M and Adu-Key'': commutative, associative, neutral element, inverse; the ``musketeer principle'' of the quantifiers ``for all'' and ``there exists''):
+satisfying eight axioms. The first four concern the addition only (the mnemonic ``CANI and ADDU'': commutative, associative, neutral element, inverse; the ``musketeer principle'' of the quantifiers ``for all'' and ``there exists''):
 \begin{enumerate}
   \item[(a1)] commutativity: $v+w=w+v$ for all $v,w\in V$;
   \item[(a2)] associativity: $(u+v)+w=u+(v+w)$ for all $u,v,w\in V$;
@@ -80,7 +80,7 @@ The other four connect the two operations, with $\lambda,\mu\in\R$ and $v,w\in V
 \end{enumerate}
 \ts{3}{1}{7:04}\ts{3}{1}{7:26}\ts{3}{1}{7:46}\ts{3}{1}{8:06}\ts{3}{1}{8:28}\ts{3}{1}{8:48}\ts{3}{1}{9:09}\ts{3}{1}{9:29}\ts{3}{1}{9:50}\ts{3}{1}{10:10}\ts{3}{1}{10:31}\ts{3}{1}{10:51}\ts{3}{1}{11:13}\ts{3}{1}{13:18}.
 \end{definition}
-In (s1) to (s3) one has to be careful about which plus and which times is which (it is worth marking them in red): in (s1) the first $\cdot$ on the left and the last $\cdot$ on the right are the s-multiplication on $V$, whereas $\lambda\cdot\mu$ is the multiplication of
+In (s1) to (s3) one has to be careful about which plus and which times is which (it is worth marking them in red): in (s1) the last $\cdot$ on the left and both $\cdot$ on the right are the s-multiplication on $V$, whereas $\lambda\cdot\mu$ is the multiplication of
 real numbers; in (s2) the $+$ in $\lambda+\mu$ is the one of $\R$, the other is the one of $V$; in (s3) both $+$ are the one of $V$. One uses the same symbols in all cases, but at the beginning colours help
 \ts{3}{1}{11:13}\ts{3}{1}{11:34}\ts{3}{1}{11:55}\ts{3}{1}{12:15}\ts{3}{1}{12:37}\ts{3}{1}{12:58}. The eight axioms are over a real number field here; everything can be slightly generalised to any underlying number field
 \ts{3}{1}{36:36}.
@@ -306,7 +306,7 @@ nothing to do with the vector alone but with the vector and the choice. ``It is 
 \ts{3}{1}{1:11:52}\ts{3}{1}{1:12:13}\ts{3}{1}{1:12:33}\ts{3}{1}{1:12:54}\ts{3}{1}{1:13:14}.
 
 \begin{definition}[New concepts: (Hamel) basis]\label{def:c03-basis}
-Let $V$ be a vector space. A subset $B\subseteq V$ is called a \textbf{basis} (a \emph{Hamel basis}, the basis of linear algebra) if for every $v\in V$ there exist a \emph{finite} subset $\{f_1,\dots,f_N\}\subseteq B$ and unique real numbers $v^1,\dots,v^N$ such that
+Let $V$ be a vector space. A subset $B\subseteq V$ is called a \textbf{basis} (a \emph{Hamel basis}, the basis of linear algebra) if for every $v\in V$ there exist a \emph{finite} subset $\{f_1,\dots,f_N\}\subseteq B$ and unique real numbers $v^1,\dots,v^N$ [precisely: every finite subset of $B$ must be linearly independent; otherwise $V$ without $0$ would be a basis too] such that
 \[
   v=v^1f_1+\dots+v^Nf_N.
 \]
@@ -420,7 +420,7 @@ As always it starts with fifteen true/false statements, now on multilinear algeb
 \begin{itemize}
   \item Commutativity of multiplication is a vector space axiom: \textbf{false}; commutativity of the addition is, the one of multiplication follows from the underlying field \ts{3}{2}{0:45}\ts{3}{2}{1:06}.
   \item Every vector space is a matrix with only one column: \textbf{false}; the polynomials of degree at most some $N$ are a vector space and not a column \ts{3}{2}{1:06}\ts{3}{2}{1:27}.
-  \item Every linear map between vector spaces can be represented by a unique square matrix: \textbf{false}; this would hold if the two dimensions were equal, but the statement says nothing about dimensions \ts{3}{2}{1:27}\ts{3}{2}{1:48}.
+  \item Every linear map between vector spaces can be represented by a unique square matrix: \textbf{false}; this would hold if the two dimensions were equal (and finite, and with a basis chosen in each space), but the statement says nothing about dimensions \ts{3}{2}{1:27}\ts{3}{2}{1:48}.
   \item Every vector space has a dual vector space: \textbf{true}; the linear maps from $V$ to the underlying field can always be constructed and collected \ts{3}{2}{1:48}\ts{3}{2}{2:08}.
   \item The set of everywhere positive functions on $\R$ with pointwise addition and s-multiplication is a vector space: \textbf{false}; there is no neutral element (the zero function is not positive) \ts{3}{2}{2:08}\ts{3}{2}{2:29}.
 \end{itemize}
@@ -448,7 +448,7 @@ As always it starts with fifteen true/false statements, now on multilinear algeb
 We build $V=\R^3$ as a vector space and relate it to the polynomials of lecture 3 (here of degree at most $2$) \ts{3}{2}{7:02}\ts{3}{2}{7:24}.
 \begin{enumerate}
   \item \emph{Vector space.} Equip $\R^3$ with entrywise addition $(a,b,c)\oplus(d,e,f):=(a+d,b+e,c+f)$ and s-multiplication $\lambda\odot(a,b,c):=(\lambda a,\lambda b,\lambda c)$ (circled symbols, to distinguish them from the operations in the entries). One checks the eight axioms;
-        each follows from the corresponding property of $\R$ in each entry (neutral element $(0,0,0)$, inverse $(-a,-b,-c)$, unit $1$). The full check, axiom by axiom, is moved to the appendix (appendix~ef{app:exam} (section ``Chapter 3'')) \ts{3}{2}{7:24}\ts{3}{2}{18:47}.
+        each follows from the corresponding property of $\R$ in each entry (neutral element $(0,0,0)$, inverse $(-a,-b,-c)$, unit $1$). The full check, axiom by axiom, is moved to the appendix (appendix~\ref{app:exam} (section ``Chapter 3'')) \ts{3}{2}{7:24}\ts{3}{2}{18:47}.
   \item \emph{A linear map.} $D\colon V\to V$, $(a,b,c)\mapsto(b,2c,0)$. It is linear: $D(\lambda v\oplus w)=\lambda\odot D(v)\oplus D(w)$, computed entrywise (the entries of $D(\lambda(a,b,c)+(d,e,f))$ are $\lambda b+e$, $2(\lambda c+f)$, $0$, which is $\lambda D(a,b,c)+D(d,e,f)$); the tutor keeps a tilde on the arrow,
         $D\colon V\xrightarrow{\sim}V$. Likewise $D\circ D\colon(a,b,c)\mapsto(2c,0,0)$ is linear \ts{3}{2}{19:30}\ts{3}{2}{19:51}\ts{3}{2}{20:13}\ts{3}{2}{20:34}\ts{3}{2}{20:54}\ts{3}{2}{21:15}\ts{3}{2}{21:36}\ts{3}{2}{21:57}\ts{3}{2}{22:18}\ts{3}{2}{23:08}\ts{3}{2}{23:28}\ts{3}{2}{23:48}\ts{3}{2}{24:09}\ts{3}{2}{24:29}\ts{3}{2}{24:50}\ts{3}{2}{25:10}\ts{3}{2}{25:30}.
   \item \emph{A covector.} $i\colon V\to\R$, $(a,b,c)\mapsto a+\tfrac12b+\tfrac13c$. It is linear (the factor $\lambda$ floats out of $a+\tfrac12b+\tfrac13c$), so $i\in V^*$ since $V^*$ is the set of linear maps $V\to\R$ \ts{3}{2}{25:51}\ts{3}{2}{26:12}\ts{3}{2}{26:35}\ts{3}{2}{26:55}\ts{3}{2}{27:16}\ts{3}{2}{27:38}\ts{3}{2}{28:00}.
@@ -495,7 +495,7 @@ This is the construction of the student's question in the lecture (\cref{sec:c03
         \ts{3}{2}{51:36}\ts{3}{2}{51:57}\ts{3}{2}{52:18}\ts{3}{2}{52:39}\ts{3}{2}{53:01}\ts{3}{2}{53:21}\ts{3}{2}{53:42}\ts{3}{2}{54:03}\ts{3}{2}{54:23}\ts{3}{2}{54:44}\ts{3}{2}{55:05}.
   \item Conclusion: one can \emph{consider} linear maps $V^*\to V^*$ as $(1,1)$-tensors (``consider'' is better than ``is'', since it is not precisely the same, but the one can be reconstructed from the other and the correspondence is well defined) \ts{3}{2}{55:05}\ts{3}{2}{55:26}\ts{3}{2}{55:47}\ts{3}{2}{56:09}.
 \end{enumerate}
-A last note: for a map $\psi\colon V\to V$ one can also think of a $(1,1)$-tensor with a similar construction, but this is more sophisticated, because one has to use that $V^{**}$ is isomorphic to $V$, which would take about a page and is left to the audience \ts{3}{2}{56:30}\ts{3}{2}{56:51}\ts{3}{2}{57:11}.
+A last note: for a map $\psi\colon V\to V$ one can also think of a $(1,1)$-tensor with a similar construction, but this is more sophisticated [the tensor itself is simply $T(\sigma,v)=\sigma(\psi(v))$; what follows is needed for the way back, from $T$ to $\psi$], because one has to use that $V^{**}$ is isomorphic to $V$, which would take about a page and is left to the audience \ts{3}{2}{56:30}\ts{3}{2}{56:51}\ts{3}{2}{57:11}.
 
 % ==================================================================
 \section*{Key concepts}
